@@ -2,9 +2,9 @@
 name: Bitácora semanal — Fase A
 description: Log corrido de las retros semanales de la Fase A (reclutamiento/validación de design partners). Una entrada por semana, la más reciente arriba, con formato fijo (foco previo · logros · qué funcionó · learnings · decisiones · scorecard H1-H6 · foco próxima semana). Carril: Notion ejecuta (Pipeline/tareas/Scorecard vivos) · esta bitácora recuerda (registro histórico agent-readable). Los learnings grandes gradúan a los docs canónicos (ICP/segmentación · learnings de validación `08` · decisions log de CLAUDE.md §4).
 type: product-strategy
-last_updated: 2026-10-11
+last_updated: 2026-10-19
 status: active
-version: 0.12
+version: 0.13
 owner: Alan Bahena
 ---
 
@@ -31,6 +31,60 @@ owner: Alan Bahena
 > ▸ 📊 Scorecard H1–H6 → delta de la semana + pointer a `10-scorecard-fase-a.md`
 > ▸ 🎯 Foco próxima semana
 > ```
+
+---
+
+## Semana 12–18 oct — "la landing quedó lista; las conversaciones no — y el viernes se sientan los dueños de Alma Verde"
+
+**▸ Foco que traíamos** (plan del 11-oct): **Lun 12** lista de documentos a Carlos → ✅ **y los mandó completos** · segundo toque a Ana → ✅ enviado; contestó una vez y no volvió a contestar · Mike → 🔀 pasó a la semana del 19-oct · Betuccini (fijar la demo del sábado) → ❌ sin confirmar; **la demo no se hizo** · contador (CFDI) → ✅ **confirmó que ya se puede facturar** · abogado (precio solo de revisar el kit y segunda cotización) → ❌ · **Mar 13** misión y visión → ❌ · run-sheet base con los 10 min de calificadores → ❌ · **Mié 14–Jue 15** demos con San Miguel y Café La Lechuza → ❌ · **Sáb 17** demo con Betuccini → ❌.
+
+**▸ 🏆 Logros**
+- **★★ Llegaron los documentos de Cacho, completos.** Es el primer compromiso revelado de Alma Verde: Carlos hizo lo que dijo en la sesión del 7-oct.
+- **★★★ Carlos abrió la puerta a los dueños.** El **viernes 23 hay un brunch empresarial en Alma Verde** con los dueños y Carlos; Carlos sugirió **llevar todo preparado para presentar el proyecto y que lo aprueben** para empezar a usarlo ahí. Es la primera vez frente a quien paga en una cuenta que ya está convencida por dentro.
+- **★ La facturación quedó resuelta:** el contador confirmó que ya se puede facturar. Se cierra el último pendiente antes del primer cobro.
+- **La landing, de la v4.7 a la v4.10:**
+  - **v4.7:** hero isométrico animado y *La realidad de hoy* con escenas.
+  - **v4.8:** *La solución*, con el video nuevo «Zenet en acción» (horizontal y vertical para celular), que sustituye al video demo.
+  - **v4.9:** fuera *El momento*, *El camino* y *Demo* de la barra.
+  - **v4.10:** *En concreto* pasa a ***Cómo empiezas***, con cinco pestañas animadas.
+- **Producto:** el fundador siguió con el desarrollo; ventas (Task 50) en curso.
+
+**▸ ✅ Qué funcionó**
+- **Cumplir lo pactado en la demo.** Con Alma Verde el acuerdo fue concreto (documentos → diagnóstico → los dueños) y cada paso se está cumpliendo, de los dos lados.
+- **El gerente como aliado interno.** Carlos no solo mandó los documentos: está armando la reunión con quien decide y dice qué llevar.
+
+**▸ 💡 Learnings**
+1. **★★ Pulir sustituyó a hablar.** Lo marcamos como riesgo la semana pasada y pasó: cuatro versiones de la landing y un video nuevo, cero conversaciones nuevas y cero mensajes nuevos. La landing quedó lista para un buen rato; **lo que sigue frenado son las demos**.
+2. **★★ Un compromiso revelado abre el siguiente.** Los documentos llegaron y, sin pedirlo, Carlos consiguió la reunión con los dueños. El *"tienes nuestro apoyo"* del 7-oct se está volviendo hechos.
+3. **★ Las demos que dependen de un mensaje sin fecha no pasan.** Betuccini se quedó *"por confirmar"* toda la semana y no se hizo; Ana contestó una vez y se enfrió. Sin dos horarios concretos en el mensaje, la demo no se agenda.
+4. **El precio se va a decir por primera vez a dueños, y no son del ICP.** Los dueños de Alma Verde son perfil ①. Lo que digan del precio cuenta como dato, pero no mueve la regla *"no mover el precio hasta oírlo de un dueño del ICP"*.
+
+**▸ 🔀 Decisiones**
+- **Prioridad #1 de la semana del 19-oct: el brunch del viernes en Alma Verde** (diagnóstico de Cacho con sus documentos reales, presentación de 10 minutos para los dueños y propuesta de arranque).
+- **Recomendación registrada para la propuesta:** arrancar en **Cacho + el centro de distribución** como Socio Fundador, al precio de fundador, y cotizar el resto del grupo (Tulum, Cancún, Mexicali) después de uno o dos meses, con resultados. **La decide el fundador antes del viernes.**
+- **El precio, en análisis antes del viernes:** el fundador considera **incluir 1-3 usuarios en vez de 5** y cobrar los extra, y que **el Socio Fundador tenga siempre la mitad**. Recomendación registrada: bajar los usuarios incluidos tiene sentido; **el $2,000 congelado se queda** (es el gancho que ya vimos en campo); lo nuevo que salga, siempre a la mitad.
+- **Ir al curso de CANIRAC Tijuana del miércoles** (herramientas digitales para restaurantes): dueños y gerentes abiertos a lo digital → meta, 3 contactos.
+- **El martes, para la landing** (decisión del fundador: hay cosas que quiere trabajar y agregar). **El tríptico** para los eventos se imprime antes del miércoles.
+
+**▸ 📊 Scorecard H1–H6** — **0 sesiones** · N = 1 (Miguel) · perfil ③ en cero (15ª) · mensajes: solo los del plan (Carlos · Ana · Betuccini), sin nuevos · H4: **los documentos de Cacho llegaron** (compromiso revelado, fuera del ICP) · semáforos sin cambio · embudo en 0 salvo ① · **legal: CFDI confirmado** · scorecard v0.10 → `10-scorecard-fase-a.md`
+
+**▸ 🎯 Foco semana 19–25 oct — el brunch de Alma Verde y un curso lleno de dueños** *(ajustado con el fundador el 19-oct)*
+
+| Día | Ventas · entrada | Preparación · producto |
+|---|---|---|
+| **Lun 19** | Retro + scorecard · mensajes: **Mike** (fijar la demo), **Betuccini** (reagendar con dos horarios concretos), **Ana** (último toque corto; si no contesta, pausa) | ★ **Diagnóstico de Cacho** con sus documentos reales |
+| **Mar 20** | — | **Landing** (lo que el fundador quiere trabajar y agregar) · **tríptico** final e impresión, para el miércoles |
+| **Mié 21** | ★ **Curso de CANIRAC Tijuana** (herramientas digitales): 3 contactos con WhatsApp · una pregunta: *"¿qué es lo que más se te va en hacer a mano?"* | **Análisis de precio** (usuarios incluidos + la regla del Socio Fundador) → decisión |
+| **Jue 22** | Mensajes a los contactos de CANIRAC con el video · demo con Mike si se agenda | **Presentación para los dueños de Alma Verde** (10 min) + propuesta · imprimir diagnóstico, tríptico y kit · ensayar · diagnóstico de ejemplo con el camino empezando por facturas |
+| **Vie 23** | ★★ **Brunch en Alma Verde con los dueños y Carlos** | — |
+| **Sáb 24** | Betuccini, si reagenda | Producto |
+| **Dom 25** | Retro + scorecard | |
+
+**Mínimo de la semana:** diagnóstico de Cacho listo e impreso · presentación y propuesta decididas antes del viernes · 3 contactos de CANIRAC · los 3 mensajes enviados.
+
+**La señal de la semana:** que los **dueños de Alma Verde aprueben arrancar**. Sería el primer Socio Fundador pagado.
+
+*▸ Pipeline: **Alma Verde en Soft-commit** (documentos ✅ → diagnóstico → brunch con los dueños el vie 23) · **Palermo pausado hasta enero** · Betuccini sin fecha · San Miguel (Ana) frío · Café La Lechuza (Mike) esta semana · Daniel Betancourt, Carlos Lomelí y Miguel Bahena siguen en el CRM sin fecha · Miguel sigue siendo el único en el N.*
 
 ---
 
