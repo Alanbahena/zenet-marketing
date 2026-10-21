@@ -1,0 +1,311 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<title>Tríptico · Zenet</title>
+<!--
+TRÍPTICO DE ZENET — Fase A · v0.1 (2026-10-20) · informativo, SIN precio (el precio va en el flyer de Socio Fundador).
+Hoja carta horizontal, doblez en C (tipo carta). Dos páginas: 1 = por fuera, 2 = por dentro.
+Caras: por fuera [② solapa 3.625 in | ⑥ contraportada 3.6875 | ① portada 3.6875]
+       por dentro [③ interior izq 3.6875 | ④ centro 3.6875 | ⑤ derecha 3.625 (se dobla hacia adentro)]
+Margen de seguridad: 0.45 in en las orillas (la Canon G4110 no imprime los últimos ~4 mm) · 0.3 in a cada lado de los dobleces.
+Imprimir: doble cara, VOLTEAR POR EL LADO CORTO · papel mate · escala 100 %.
+Imágenes en _assets/triptico/ (capturas de la landing v4.10 a 3-4×: el restaurante del hero con las 4 píldoras que ya son ciertas, las escenas de La realidad de hoy y los dibujos de Cómo empiezas).
+QR: go.zenetapp.com/triptico (Hablemos) · go.zenetapp.com/triptico-video (video, #trato) — Dub, tag fisico, utm_source=triptico.
+PDF: Chrome headless → _export/triptico/triptico_v01.pdf  (pdfinfo: Pages == 2)
+-->
+<link href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@400;500;600&family=Onest:wght@500;600;700&display=swap" rel="stylesheet">
+<style>
+  :root{--off:#FFFCFA;--off2:#F9F4EF;--ch:#2B3738;--t7:#4B5E5E;--g3:#8C9A95;--g1:#D1DBD7;--ac:#2E6E62;--mint:#BFE2D9;--mint2:#E4F2EE;--peach:#F4DED0;--pe7:#8A5A3C;--fd:"Onest",sans-serif;--fb:"Hanken Grotesk",sans-serif}
+  @page{size:11in 8.5in;margin:0}
+  *{box-sizing:border-box}
+  html,body{margin:0;background:#E6E2DC}
+  body{font-family:var(--fb);color:var(--ch);line-height:1.36;-webkit-print-color-adjust:exact;print-color-adjust:exact}
+  .sheet{position:relative;width:11in;height:8.5in;background:var(--off);display:flex;margin:0 auto .3in;page-break-after:always;overflow:hidden}
+  @media print{html,body{background:none}.sheet{margin:0}}
+  .p{position:relative;height:100%;padding:.45in .3in;display:flex;flex-direction:column}
+  .w1{width:3.6875in}.w2{width:3.625in}
+  .sheet .p:first-child{padding-left:.45in}.sheet .p:last-child{padding-right:.45in}
+  .alt{background:var(--off2)}
+  p{margin:0}
+  .eb{font:600 6.8pt var(--fd);letter-spacing:.09em;text-transform:uppercase;color:var(--ac);margin-bottom:.07in}
+  h2{margin:0;font:700 14.5pt/1.12 var(--fd);letter-spacing:-.015em;text-wrap:balance}
+  h2 em{font-style:normal;color:var(--ac)}
+  .lead{font-size:8.4pt;color:var(--t7);margin-top:.08in}
+  .k{font:600 6.4pt var(--fd);letter-spacing:.08em;text-transform:uppercase;color:var(--g3);margin:.14in 0 .05in}
+
+  /* ① portada */
+  .cover{justify-content:space-between}
+  .logo{width:1.25in;height:auto;display:block}
+  .cover h1{margin:.32in 0 0;font:700 24pt/1.05 var(--fd);letter-spacing:-.025em;text-wrap:balance}
+  .cover h1 em{font-style:normal;color:var(--ac)}
+  .rest{position:relative;margin:.15in -.12in 0}
+  .rest img{display:block;width:100%;height:auto}
+  .pill{position:absolute;transform:translate(-50%,-135%);white-space:nowrap;font:600 6.2pt var(--fd);color:#fff;background:var(--ac);border-radius:99px;padding:.035in .075in;box-shadow:0 3px 7px -3px rgba(46,110,98,.6)}
+  .cta{display:flex;align-items:center;gap:.08in;font:600 9.2pt/1.25 var(--fd);color:var(--ac);border-top:1px solid var(--g1);padding-top:.12in}
+  .cta svg{flex:none;width:.2in;height:.2in}
+
+  /* ② solapa */
+  .pr{display:grid;grid-template-columns:.98in 1fr;gap:.11in;align-items:start;margin-top:.15in}
+  .pr img{width:100%;height:auto;border-radius:6px;border:1px solid rgba(43,55,56,.10);display:block}
+  .pr b{display:block;font:600 8.8pt/1.2 var(--fd);margin-bottom:.03in}
+  .pr b i{font-style:normal;color:var(--ac);margin-right:.04in}
+  .pr span{display:block;font-size:7.5pt;line-height:1.36;color:var(--t7)}
+  .dato{margin-top:.15in;background:var(--peach);border-radius:8px;padding:.1in .12in;font-size:7.6pt;line-height:1.38;color:#5E4130}
+  .dato strong{font:700 15pt/1 var(--fd);color:var(--pe7);display:block;margin-bottom:.03in;letter-spacing:-.01em}
+  .dato small{display:block;margin-top:.05in;font-size:6.4pt;color:var(--pe7)}
+
+  /* ③ la solución */
+  .def{font-size:8.2pt;color:var(--t7);margin-top:.08in}
+  .def b{color:var(--ch);font-weight:600}
+  .li{display:grid;grid-template-columns:.22in 1fr;gap:.07in;align-items:start;margin-top:.065in;font-size:7.7pt;line-height:1.35;color:var(--t7)}
+  .li i{font:700 7pt/.22in var(--fd);font-style:normal;text-align:center;width:.22in;height:.22in;border-radius:50%;background:var(--mint2);color:var(--ac)}
+  .li b{color:var(--ch);font-family:var(--fd);font-weight:600}
+  .gan .li i{background:var(--ac);color:#fff}
+  .qrb{margin-top:auto;display:grid;grid-template-columns:.85in 1fr;gap:.12in;align-items:center;background:#fff;border:1px solid rgba(46,110,98,.2);border-radius:10px;padding:.1in}
+  .qrb img{width:.85in;height:.85in;display:block}
+  .qrb b{display:block;font:600 9pt/1.2 var(--fd);color:var(--ac)}
+  .qrb span{font-size:7pt;color:var(--g3)}
+
+  /* ④ ⑤ cómo empiezas */
+  .st{margin-top:.13in}
+  .st img{display:block;width:100%;height:auto;border-radius:8px;border:1px solid rgba(43,55,56,.10)}
+  .st b{display:flex;align-items:center;gap:.06in;margin-top:.06in;font:600 8.8pt/1.2 var(--fd)}
+  .st b i{font-style:normal;color:var(--ac)}
+  .st span{display:block;font-size:7.4pt;line-height:1.34;color:var(--t7);margin-top:.025in}
+  .st span strong{color:var(--ch);font-weight:600}
+  .pc{font:600 5.4pt var(--fd);letter-spacing:.05em;text-transform:uppercase;color:var(--t7);background:#EDF3F1;border:1px solid rgba(46,110,98,.22);border-radius:99px;padding:.02in .06in;white-space:nowrap}
+  .ej{margin-top:auto;padding-top:.08in;font-size:6.2pt;color:var(--g3);text-align:right}
+
+  /* ⑥ contraportada */
+  .ben{margin-top:.1in}
+  .ben div{padding:.065in 0;border-top:1px solid var(--g1);font-size:7.6pt;color:var(--t7);line-height:1.34}
+  .ben div:first-child{border-top:0}
+  .ben b{display:block;font:600 8.4pt var(--fd);color:var(--ch)}
+  .fund{display:grid;grid-template-columns:.62in 1fr;gap:.11in;align-items:center;margin-top:.16in}
+  .fund img{width:.62in;height:.62in;border-radius:50%;object-fit:cover;object-position:50% 22%;display:block}
+  .fund b{display:block;font:600 8.6pt var(--fd)}
+  .fund small{display:block;font-size:6.8pt;color:var(--g3);margin-bottom:.03in}
+  .fund span{display:block;font-size:7.3pt;line-height:1.32;color:var(--t7)}
+  .hab{margin-top:auto;background:var(--ac);color:#fff;border-radius:12px;padding:.14in .14in .12in}
+  .hab h3{margin:0 0 .09in;font:700 11.5pt/1.15 var(--fd);letter-spacing:-.01em}
+  .hab .row{display:grid;grid-template-columns:.86in 1fr;gap:.12in;align-items:center}
+  .hab .qr{background:#fff;border-radius:6px;padding:.05in}
+  .hab .qr img{width:100%;height:auto;display:block}
+  .hab .c{font-size:7.6pt;line-height:1.55}
+  .hab .c b{font-family:var(--fd);font-weight:600}
+  .foot{margin-top:.11in;font-size:5.8pt;line-height:1.35;color:var(--g3);text-align:center}
+
+  /* v0.1 · ajustes de espacio (20-oct): la portada con el restaurante más grande; cada cara llena su alto */
+  .cover h1{font-size:26pt;margin-top:.36in}
+  .rest{margin:.1in -.42in 0 -.04in}
+  .pill{font-size:6.6pt}
+  .solapa .pr{grid-template-columns:1.12in 1fr;margin-top:.22in}
+  .solapa .pr span{font-size:7.9pt}
+  .solapa .pr b{font-size:9.2pt}
+  .solapa .dato{margin-top:.22in;font-size:7.9pt}
+  .contra h2{font-size:15.5pt}
+  .contra .lead{font-size:8.6pt;margin-top:.1in}
+  .contra .ben{margin-top:.16in}
+  .contra .ben div{font-size:8pt;padding:.085in 0}
+  .contra .ben b{font-size:8.9pt}
+  .contra .fund{grid-template-columns:.76in 1fr;margin-top:.24in}
+  .contra .fund img{width:.76in;height:.76in}
+  .contra .fund span{font-size:7.8pt}
+  .sol .def{font-size:8.5pt;margin-top:.1in}
+  .sol .k{margin-top:.24in}
+  .sol .li{font-size:8.1pt;margin-top:.085in}
+  .sol .qrb{margin-top:.28in}
+  .ce .lead{font-size:8.6pt}
+  .ce .st{margin-top:.24in}
+  .ce .st span,.cd .st span{font-size:7.9pt}
+  .ce .st b,.cd .st b{font-size:9.2pt}
+  .cd{justify-content:space-between}
+  .cd .st{margin-top:0}
+  em.pc{display:inline-block;font-style:normal;margin-top:.04in}
+
+  /* portada v2: el restaurante grande, pegado al titular, sobre un piso suave; el CTA abajo */
+  .cover{justify-content:flex-start}
+  .cover .rest{margin:.34in -.95in 0 -.06in}
+  .cover .rest::before{content:'';position:absolute;left:4%;right:8%;top:18%;bottom:-4%;border-radius:50%;background:radial-gradient(closest-side,rgba(191,226,217,.55),rgba(191,226,217,0));z-index:0}
+  .cover .rest img{position:relative;z-index:1}
+  .cover .pill{z-index:2;font-size:7pt}
+  .cover .cta{margin-top:auto}
+
+  /* portada v3: tres pisos parejos (logo + titular · el restaurante sobre su piso · la invitación) */
+  .cover{justify-content:space-between}
+  .cover h1{font-size:28pt;margin-top:.4in}
+  .cover .rest{margin:0 -.3in 0 -.04in}
+  .cover .rest::before{left:-2%;right:-2%;top:22%;bottom:-10%}
+  .cover .cta{margin-top:0}
+  .baj{margin-top:.16in;font:500 11pt/1.35 var(--fb);color:var(--t7);max-width:2.7in}
+
+  /* portada v4: números en el dibujo, las píldoras abajo como leyenda (la figura se ve completa) */
+  .cover .mk{position:absolute;z-index:2;transform:translate(-50%,-50%);width:.2in;height:.2in;border-radius:50%;background:var(--ac);color:#fff;font:700 7.2pt/.2in var(--fd);text-align:center;box-shadow:0 0 0 2px #fff,0 3px 6px -2px rgba(46,110,98,.6)}
+  .leg{display:flex;flex-wrap:wrap;gap:.07in .08in;margin-top:-.05in}
+  .leg span{display:inline-flex;align-items:center;gap:.06in;font:600 7.6pt var(--fd);color:var(--ac);background:var(--mint2);border:1px solid rgba(46,110,98,.2);border-radius:99px;padding:.04in .1in .04in .05in}
+  .leg i{font-style:normal;width:.17in;height:.17in;border-radius:50%;background:var(--ac);color:#fff;font:700 6.6pt/.17in var(--fd);text-align:center}
+  .leg{display:grid;grid-template-columns:1fr 1fr;gap:.07in}
+  .leg span{white-space:nowrap}
+
+  /* solapa v2: los bloques se reparten a lo alto, escenas más grandes y el puente hacia La solución */
+  .solapa{justify-content:space-between}
+  .solapa .pr{grid-template-columns:1.3in 1fr;margin-top:0}
+  .solapa .dato{margin-top:0}
+  .puente{display:flex;align-items:center;gap:.08in;font:600 9pt/1.25 var(--fd);color:var(--ac);border-top:1px solid var(--g1);padding-top:.12in}
+  .puente svg{flex:none;width:.2in;height:.2in}
+
+  /* contraportada v2: beneficios con ✓ (como Qué ganas) y "Cómo entras" antes de Hablemos */
+  .contra .ben2{margin-top:.14in}
+  .contra .ben2 .li{font-size:8pt;margin-top:.09in}
+  .contra .ben2 .li i{background:var(--ac);color:#fff}
+  .contra .entra .k{margin-top:.24in}
+  .contra .entra .li{font-size:8pt;margin-top:.075in}
+  .contra .hab{margin-top:auto}
+  .hab .qrl{margin-top:.05in;font:600 6pt var(--fd);color:#CFE8E0;text-align:center;white-space:nowrap}
+
+  /* la solución v2: se reparte a lo alto y cierra con la tarjeta del video (póster + QR) */
+  .sol{justify-content:space-between}
+  .sol .k{margin-top:0}
+  .vid{background:#fff;border:1px solid rgba(46,110,98,.2);border-radius:10px;overflow:hidden}
+  .vth{position:relative}
+  .vth img{display:block;width:100%;height:auto}
+  .play{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);width:.42in;height:.42in;border-radius:50%;background:var(--ac);color:#fff;display:grid;place-items:center;box-shadow:0 6px 14px -6px rgba(46,110,98,.8)}
+  .play svg{width:.2in;height:.2in;margin-left:.02in}
+  .vq{display:grid;grid-template-columns:.78in 1fr;gap:.11in;align-items:center;padding:.09in .1in}
+  .vq img{width:.78in;height:.78in;display:block}
+  .vq b{display:block;font:600 9pt/1.2 var(--fd);color:var(--ac);margin-bottom:.03in}
+  .vq span{display:block;font-size:7pt;line-height:1.35;color:var(--g3)}
+
+  /* cómo empiezas v2: las dos caras reparten sus bloques a lo alto */
+  .ce{justify-content:space-between}
+  .ce .st{margin-top:0}
+  .cd .ej{margin-top:.06in;padding-top:0}
+
+  .dev{display:grid;grid-template-columns:auto 1fr;gap:.12in;align-items:center;background:var(--mint2);border:1px solid rgba(46,110,98,.2);border-radius:10px;padding:.11in .13in}
+  .dev .ics{display:flex;gap:.06in;color:var(--ac)}
+  .dev .ics svg{height:.26in;width:auto}
+  .dev p{font-size:7.8pt;line-height:1.35;color:var(--t7)}
+  .dev b{color:var(--ch);font-family:var(--fd);font-weight:600}
+
+  /* impresión en opalina marfil (20-oct): sin fondos de cara y la hoja en blanco puro → la impresora no pone tinta de fondo y se ve el marfil del papel; un desfase en la doble cara no deja tiras */
+  .sheet{background:#fff}
+  .alt{background:transparent}
+  .easy{margin-top:.1in;font:500 10.5pt/1.3 var(--fb);color:var(--t7)}
+</style>
+</head>
+<body>
+
+<!-- ═══ PÁGINA 1 · POR FUERA ═══ -->
+<div class="sheet">
+
+  <!-- ② SOLAPA · la realidad de hoy -->
+  <div class="p w2 alt solapa">
+    <div><p class="eb">La realidad de hoy</p>
+    <h2>Lo más caro de tu operación no se compra. <em>Se carga.</em></h2></div>
+    <div class="pr"><img src="_assets/triptico/problema-1.jpg" alt="">
+      <div><b><i>01</i>Todo se hace a mano</b><span>Capturar facturas en el sistema, contar inventarios, crear órdenes de compra, actualizar archivos de Excel renglón por renglón. Son horas que nadie ve, y cada captura a mano es un error esperando a pasar.</span></div></div>
+    <div class="pr"><img src="_assets/triptico/problema-2.jpg" alt="">
+      <div><b><i>02</i>Cada cambio se come tu margen</b><span>Sube un insumo, cambia un proveedor, sube la renta o el mantenimiento, rota tu personal. Lo que ordenaste hace meses ya no funciona, y volver a acomodarlo todo es complicado.</span></div></div>
+    <div class="dato"><strong>Hasta 40 %</strong>En el primer semestre de 2026, los restaurantes absorbieron alzas de hasta 40 % en carne, lácteos, verduras, jitomate y aguacate.<small>CANIRAC · El Imparcial, 12 de agosto de 2026</small></div>
+    <div class="pr"><img src="_assets/triptico/problema-3.jpg" alt="">
+      <div><b><i>03</i>Todo depende de 1&nbsp;a&nbsp;3&nbsp;personas clave</b><span>Tu administrador, tu gerente, tu chef o tú. Diseñan los procesos, los mantienen día a día y toman las decisiones más importantes. Si una falta, ¿qué se rompería?</span></div></div>
+    <p class="puente"><svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M16 10H5M9 5.5 4.5 10 9 14.5"/></svg>Este es el trabajo que Zenet carga contigo.</p>
+  </div>
+
+  <!-- ⑥ CONTRAPORTADA · socios fundadores + hablemos -->
+  <div class="p w1 contra">
+    <p class="eb">Socios Fundadores</p>
+    <h2>Forma parte de los primeros <em>Socios Fundadores</em> de Zenet.</h2>
+    <p class="lead">Un grupo pequeño de restaurantes que construyen Zenet junto a su fundador, con su operación real como guía.</p>
+    <div class="ben2">
+      <div class="li"><i>✓</i><span><b>Atención directa del fundador:</b> trabajas con quien construye Zenet, no con un equipo de soporte.</span></div>
+      <div class="li"><i>✓</i><span><b>Tu voz en el producto:</b> lo que se construye se moldea con lo que tú necesitas.</span></div>
+      <div class="li"><i>✓</i><span><b>Condiciones de fundador, para siempre:</b> un trato preferente que se queda contigo mientras seas parte.</span></div>
+    </div>
+    <div class="fund"><img src="_assets/triptico/alan.jpg" alt="Alan Bahena">
+      <div><b>Alan Bahena</b><small>Fundador de Zenet</small><span>De los sistemas de las grandes industrias, al back-of-house de tu restaurante.</span></div></div>
+    <div class="entra">
+      <p class="k">Cómo entras</p>
+      <div class="li"><i>1</i><span><b>Platicamos 20 minutos</b> de cómo opera tu restaurante.</span></div>
+      <div class="li"><i>2</i><span><b>Te enseñamos cómo se vería tu diagnóstico,</b> con un ejemplo.</span></div>
+      <div class="li"><i>3</i><span><b>Decides si entras</b> al programa.</span></div>
+    </div>
+    <div class="hab">
+      <h3>Si esto suena a tu restaurante, hablemos.</h3>
+      <div class="row"><div><div class="qr"><img src="_assets/triptico/qr-triptico.svg" alt="QR"></div><p class="qrl">Escanea para conocer más</p></div>
+        <div class="c"><b>WhatsApp</b> +52 664 194 6634<br>alan@zenetapp.com<br><b>zenetapp.com</b></div></div>
+    </div>
+    <p class="foot">© 2026 Zenet® · Marca registrada ante el IMPI<br>Programa limitado a los primeros Socios Fundadores</p>
+  </div>
+
+  <!-- ① PORTADA -->
+  <div class="p w1 cover">
+    <div>
+      <img class="logo" src="../../Branding/_context/assets/logos/zenet-imagotipo-carbon.svg" alt="Zenet">
+      <h1>El caos <em>no es el precio</em> de tener un restaurante.</h1>
+      <p class="baj">Zenet carga el trabajo manual de tu back-of-house.</p>
+    </div>
+    <div class="rest"><img src="_assets/triptico/restaurante.png" alt="">
+      <span class="mk" style="left:45.4%;top:28.5%">1</span>
+      <span class="mk" style="left:87.5%;top:45%">2</span>
+      <span class="mk" style="left:75%;top:56.5%">3</span>
+      <span class="mk" style="left:54.5%;top:63.5%">4</span>
+    </div>
+    <div class="leg"><span><i>1</i>Tu inventario en orden</span><span><i>2</i>Compras al día</span><span><i>3</i>Precios por proveedor</span><span><i>4</i>Una foto y listo</span></div>
+    <p class="cta"><span>Descubre qué puede hacer Zenet por tu administración</span><svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 10h11M11 5.5 15.5 10 11 14.5"/></svg></p>
+  </div>
+</div>
+
+<!-- ═══ PÁGINA 2 · POR DENTRO ═══ -->
+<div class="sheet">
+
+  <!-- ③ LA SOLUCIÓN -->
+  <div class="p w1 alt sol">
+    <div><p class="eb">La solución</p>
+    <h2>Zenet carga el trabajo. <em>Tú decides lo importante.</em></h2>
+    <p class="def"><b>Zenet</b> es un sistema con inteligencia artificial, fácil de usar, que carga el trabajo manual del back-of-house de tu restaurante: desde tus compras, costos e inventario hasta tus protocolos diarios.</p></div>
+    <div><p class="k">Qué hace</p>
+    <div class="li"><i>1</i><span><b>Analiza lo que ya tienes:</b> tus costos, recetas e inventario, como los tengas.</span></div>
+    <div class="li"><i>2</i><span><b>Lo pone en orden:</b> estructura tus procesos, tus insumos y sus unidades: todo conectado.</span></div>
+    <div class="li"><i>3</i><span><b>Lo mantiene al día:</b> cuando algo cambia, Zenet lo carga contigo.</span></div></div>
+    <div><p class="k">Qué ganas</p>
+    <div class="gan">
+      <div class="li"><i>✓</i><span><b>Recuperas tu tranquilidad y tu enfoque:</b> la administración deja de depender de una persona, y tu cabeza vuelve a lo que importa: tu gente, la experiencia y la calidad.</span></div>
+      <div class="li"><i>✓</i><span><b>Recuperas tiempo:</b> lo que antes te tomaba horas a mano, hoy toma minutos, porque todo está conectado.</span></div>
+      <div class="li"><i>✓</i><span><b>El dinero deja de irse en silencio:</b> ves qué costos te pegan más y decides a tiempo cómo cuidar tu margen.</span></div>
+    </div></div>
+    <div class="vid">
+      <div class="vth"><img src="_assets/triptico/video-poster.jpg" alt=""><span class="play"><svg viewBox="0 0 24 24"><path d="M8 5.5v13l11-6.5z" fill="currentColor"/></svg></span></div>
+      <div class="vq"><img src="_assets/triptico/qr-triptico-video.svg" alt="QR"><div><b>Mira a Zenet en acción</b><span>Un video de 1 minuto. Escanéalo con la cámara de tu celular.</span></div></div>
+    </div>
+  </div>
+
+  <!-- ④ CÓMO EMPIEZAS · centro -->
+  <div class="p w1 ce">
+    <div><p class="eb">Cómo empiezas</p>
+    <h2>Empieza con lo que ya tienes: <em>tus compras y tus ventas.</em></h2>
+    <p class="easy">Tan fácil como mandar un WhatsApp.</p></div>
+    <div class="st"><img src="_assets/triptico/paso-1.jpg" alt="">
+      <b><i>01</i>Tu diagnóstico inicial</b><span>Como un chequeo: Zenet revisa tus documentos, te dice cómo está tu operación hoy y por dónde empezar.</span></div>
+    <div class="st"><img src="_assets/triptico/paso-2.jpg" alt="">
+      <b><i>02</i>Tu operación en orden</b><span>Tu almacén, tus recetas, tus insumos y tus procesos, en orden y al día.</span></div>
+    <div class="dev">
+      <div class="ics"><svg viewBox="0 0 32 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"><rect x="5" y="3" width="22" height="14" rx="1.6"/><path d="M2 20h28l-2 2H4z"/></svg><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><rect x="4" y="2" width="16" height="20" rx="2"/><circle cx="12" cy="18.5" r=".9" fill="currentColor"/></svg><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><rect x="7" y="2" width="10" height="20" rx="2"/><path d="M10.5 4.5h3"/></svg></div>
+      <p><b>Sin instalar nada y sin cambiar tu POS.</b> Desde tu laptop, tu tablet o tu celular.</p>
+    </div>
+  </div>
+
+  <!-- ⑤ CÓMO EMPIEZAS · derecha (se dobla hacia adentro) -->
+  <div class="p w2 cd">
+    <div class="st"><img src="_assets/triptico/paso-3.jpg" alt="">
+      <b><i>03</i>Compras y proveedores</b><span>Mándale tu factura por WhatsApp, en foto o en archivo, y Zenet guarda y analiza tus precios y tus proveedores.</span></div>
+    <div class="st"><img src="_assets/triptico/paso-4.jpg" alt="">
+      <b><i>04</i>Ventas y lo que vas a necesitar</b><em class="pc">En construcción</em><span>Con el historial de tus ventas, Zenet calcula cuánto vas a necesitar de cada insumo para los próximos días y te prepara las órdenes de compra. <strong>Tú las apruebas.</strong></span></div>
+    <div class="st"><img src="_assets/triptico/paso-5.jpg" alt="">
+      <b><i>05</i>Tu restaurante inteligente</b><span>Pregúntale por tu food cost, tus precios, tus recetas o cómo usar Zenet. <strong>Tú decides.</strong></span><p class="ej">Ejemplos con datos ficticios</p></div>
+  </div>
+</div>
+
+</body>
+</html>
