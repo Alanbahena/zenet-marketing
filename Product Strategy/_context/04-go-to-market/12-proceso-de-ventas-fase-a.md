@@ -1,11 +1,11 @@
 ---
 name: Proceso de ventas — Fase A
-description: "El proceso operativo de la Fase A, del primer mensaje al Socio Fundador activo. Dos capas: el script ensayable (Discovery · Pitch · Cierre · Navegar el final · Objeciones, cada uno con Qué busco / Lo que digo / Qué escucho) y el pipeline con sus nueve conteos. Comprime las 8 etapas del sales motion al ICP de la Fase A (el dueño que carga la operación y decide solo). Termina en un sí a la oferta Socio Fundador con el precio dicho. v0.1 cerrada el 15-sep-2026, escrita sección por sección con el fundador. Deja explícita la deuda de artefactos (mensajes v0.3 · runsheet · flyer · kit de bienvenida · scorecard v0.5 — todo cerrado al 16-sep; queda el flyer de primer toque, el #9 en papel). 16-sep: §1 gana el primer toque en persona y la regla enseñar ≠ recorrer el diagnóstico de ejemplo."
+description: "El proceso operativo de la Fase A, del primer mensaje al Socio Fundador activo. Dos capas: el script ensayable (Discovery · Pitch · Cierre · Navegar el final · Objeciones, cada uno con Qué busco / Lo que digo / Qué escucho) y el pipeline con sus nueve conteos. Comprime las 8 etapas del sales motion al ICP de la Fase A (el dueño que carga la operación y decide solo). Termina en un sí a la oferta Socio Fundador con el precio dicho. v0.1 cerrada el 15-sep-2026, escrita sección por sección con el fundador. Deja explícita la deuda de artefactos (mensajes v0.3 · runsheet · flyer · kit de bienvenida · scorecard v0.5 — todo cerrado al 16-sep; queda el flyer de primer toque, el #9 en papel). 16-sep: §1 gana el primer toque en persona y la regla enseñar ≠ recorrer el diagnóstico de ejemplo. 21-oct (v0.1.2): §3 y §4 con el paquete fundador (3 usuarios · regla de la mitad · CEDIS), el monto a su medida, el punto honesto y el kit v0.3 con firma."
 type: product-strategy
 research_stage: discovery-pre-PMF
-last_updated: 2026-10-05
+last_updated: 2026-10-21
 status: active
-version: 0.1.1
+version: 0.1.2
 owner: Alan Bahena
 ---
 
@@ -178,6 +178,8 @@ Que describa el valor **en sus palabras** (*"me quita X de encima"* · *"me ente
 ## 3. Cierre
 
 > `[Borrador del fundador · 15-sep]` La pregunta de cierre, la concesión **sin plazo** (se decide en la sesión de entrega, no en siete días) y el beneficio central del Socio Fundador (*Alan en su operación cada semana*) son de Alan. Dicho como beneficio y no como contrato: nunca *"te construyo features"* → *"lo que te estorbe es lo que se construye primero; tu operación moldea lo que Zenet va a ser"* (veto de la retro 13-sep). La oferta es la de la retro del 13-sep; el argumento del punto es el de `06-argumentación` §4.6.
+>
+> **Actualización 21-oct (v0.1.2 · decisión del fundador):** la oferta pasa al **paquete fundador** de `02-programa` (actualización 21-oct): $2,000 + IVA por sucursal o CEDIS con **3 usuarios** (extra $250) · lista $4,000 (extra $500) · lo de hoy no sube · **lo nuevo, a la mitad** · un lugar = un restaurante con todas sus sucursales y su CEDIS. Entra el monto *a su medida* y el punto se dice sin redondear a favor. Mismo texto que el script v0.2 y el kit v0.3.
 
 ### Qué busco
 
@@ -191,15 +193,22 @@ Un **sí con el precio dicho** — o un no claro. Solo cierro con quien ya quier
 
 **Los beneficios** *(después del sí · antes del precio · el flyer los trae impresos)*
 > *"Como Socio Fundador entras con tres cosas que nadie más va a tener.*
-> *Uno: yo, en tu operación, cada semana. Lo que te estorbe de verdad es lo que se construye primero — tu operación moldea lo que Zenet va a ser. Eso no lo compras después a ningún precio.*
-> *Dos: el precio se te queda fijo para siempre. Los que entren después van a pagar más.*
-> *Tres: cero riesgo. Sin compromiso, te vas cuando quieras — y si el diagnóstico no te sirve, te regreso el dinero."*
+> *Uno: yo, en tu operación, cada semana durante tus primeros tres meses, y después tu línea directa conmigo, siempre. Lo que te estorbe de verdad es lo que se construye primero.*
+> *Dos: tu precio no sube nunca, y todo lo nuevo que salga lo pagas a la mitad.*
+> *Tres: cero riesgo. Sin compromiso, te vas cuando quieras, y si el diagnóstico no te sirve, te regreso el primer mes."*
 
 **El flyer sobre la mesa** *(la oferta completa, de una vez, sin adornos)*
-> *"El precio de lista es de cuatro mil más IVA por sucursal. Como Socio Fundador pagas dos mil más IVA, desde el primer mes, y no te sube nunca mientras sigas conmigo. Incluye cinco usuarios por sucursal; cada usuario extra, doscientos cincuenta. El primer mes incluye tu diagnóstico con tus documentos, tus compras corriendo con tus facturas y a mí directo cada semana. Son cinco lugares."* *(5-oct: precio fijo — antes, mes 1 $2,500 y desde el mes 2 $1,500; ver `02-programa`. 8-oct: sale el descuento desde la 3ª sucursal y entran 5 usuarios incluidos + $250 por usuario extra.)*
+> *"El precio de lista es de cuatro mil más IVA por sucursal al mes. Como Socio Fundador pagas dos mil más IVA, desde el primer mes, con tres usuarios incluidos; cada usuario extra, doscientos cincuenta. Si tienes CEDIS, se cobra como una sucursal. Entra todo tu paquete: el diagnóstico, tu operación en orden, compras y proveedores, el asistente, y lo que salga después, como ventas y órdenes de compra. Son cinco lugares, uno por restaurante, con todas sus sucursales."* *(5-oct: precio fijo — antes, mes 1 $2,500 y desde el mes 2 $1,500. 8-oct: 5 usuarios + $250 por extra. 21-oct: paquete fundador con 3 usuarios y la regla de la mitad; ver `02-programa`.)*
+
+**A su medida** *(con sus sucursales y su gente, que salieron en Discovery)*
+> *"En tu caso: [n] sucursales y [n] usuarios, [monto] más IVA al mes."*
+
+Monto = sucursales o CEDIS × $2,000 + usuarios extra × $250 (antes de IVA). Ejemplos del flyer: 1 sucursal y 3 usuarios = $2,000 · 1 y 5 = $2,500 · 2 y 8 = $4,500.
 
 **El punto** *(por qué el precio es chico · con sus ventas, que salieron en Discovery; si no salieron, se preguntan aquí: "¿andas más cerca de 200 o de 500 al mes?")*
-> *"No sé cuántos puntos hay escondidos en tu operación. Tú tampoco — y ese es justo el problema. A tus ventas, un punto de insumos son como [1% de sus ventas mensuales] pesos al mes. El programa cuesta menos de un punto. Si encontramos uno solo, salió sobrado. Si no encontramos ninguno, te regreso el diagnóstico."*
+> *"No sé cuántos puntos hay escondidos en tu operación. Tú tampoco — y ese es justo el problema. A tus ventas, un punto de insumos son como [1% de su venta mensual por sucursal] pesos al mes. El programa cuesta [menos de un punto · lo mismo que un punto]. Si encontramos uno solo, salió sobrado. Si no encontramos ninguno, te regreso el primer mes."*
+
+*"Menos de un punto"* solo si vende más de $200,000 al mes por sucursal (1 % > $2,000). Si no, *"lo mismo que un punto"*. Nunca se redondea a favor.
 
 **La única concesión** *(decidida de antemano · sin plazo · el momento es la sesión de entrega)*
 > *"Lo pagas hoy, para que arranque tu diagnóstico. Y el día que te lo entrego, si no te dice nada que te sirva, me lo dices ahí mismo y te regreso el dinero."*
@@ -207,7 +216,7 @@ Un **sí con el precio dicho** — o un no claro. Solo cierro con quien ya quier
 Es subjetiva a propósito: una garantía de *"si no te sirve"* funciona porque no se litiga.
 
 **Si pide descuento**
-> *"El precio de fundador ya es el descuento — por eso se queda fijo para siempre. Lo que sí puedo hacer es que no arriesgues nada: si el diagnóstico no te sirve, te regreso el dinero."*
+> *"El precio de fundador ya es el descuento — por eso no sube nunca, y lo nuevo te cuesta la mitad. Lo que sí puedo hacer es que no arriesgues nada: si el diagnóstico no te sirve, te regreso el primer mes."*
 
 **Si dice *"déjame pensarlo"***
 > *"Claro. ¿Qué te haría falta ver para decidir?"* — y se resuelve **eso**. No se repite el pitch.
@@ -223,7 +232,7 @@ Es subjetiva a propósito: una garantía de *"si no te sirve"* funciona porque n
 
 **Qué se registra:** precio dicho ✓ · reacción textual · sí / no / pensarlo · el porqué · **solo cuenta como intent si lo dijo el que paga** (`11` §2.3).
 
-**Desviaciones al canon que esta oferta introduce — se registran en `02-programa-socio-fundador-offer.md` y `01-modelo-comercial-y-terminos.md`, no aquí:** (1) mes 1 a $2,500 vs *NO setup fee* · (2) sin compromiso vs 90 días mínimos · (3) $1,500 = precio de lista, no 20-30% off — el *"preferencial"* es contra el precio futuro · (4) reembolso sin plazo vs ventana de 7 días · **(5)** el acuerdo es el kit + *"va"* por WhatsApp vs MSA + DocuSign. Si funcionan, gradúan; si no, mueren ahí. ✅ registradas el 16-sep.
+**Desviaciones al canon que esta oferta introduce — se registran en `02-programa-socio-fundador-offer.md` y `01-modelo-comercial-y-terminos.md`, no aquí:** (1) mes 1 a $2,500 vs *NO setup fee* · (2) sin compromiso vs 90 días mínimos · (3) $1,500 = precio de lista, no 20-30% off — el *"preferencial"* es contra el precio futuro · (4) reembolso sin plazo vs ventana de 7 días · **(5)** el acuerdo es el kit vs MSA + DocuSign (desde el 5-oct se firma, en papel o electrónica; ya no basta el *"va"* por WhatsApp). Si funcionan, gradúan; si no, mueren ahí. ✅ registradas el 16-sep. *(Las (1) y (3) cambiaron el 5-oct y el 21-oct: precio fijo de $2,000 y paquete fundador; ver `02-programa`.)*
 
 
 ## 4. Navegar el final de la venta
@@ -237,16 +246,16 @@ Que el sí se vuelva **pago, documentos y fecha — hoy, en la mesa**. Un sí si
 ### Lo que digo
 
 **En la mesa, antes de levantarse** *(los tres pasos seguidos, sin pausa)*
-> *"Va. Te mando ahorita por WhatsApp tu bienvenida como Socio Fundador: ahí viene todo por escrito y la cuenta para la transferencia. ¿A qué correo y con qué RFC te facturo?"*
-> *"Para armar tu diagnóstico necesito de ti esta semana, como lo tengas: tus recetas, tu lista de insumos o inventario, tu carta, fotos de tus últimas facturas — y si quieres la lectura de costos, tu estado de resultados. En la bienvenida viene la lista. ¿Te caen bien para el jueves?"*
+> *"Va. Aquí está tu bienvenida como Socio Fundador: viene todo por escrito, lo que acordamos y la cuenta para la transferencia. Se firma, en papel o electrónica. ¿A qué correo y con qué RFC te facturo?"*
+> *"Para armar tu diagnóstico necesito de ti esta semana, como lo tengas: tu recetario, tu inventario, tu carta, tu historial de compras o fotos de tus facturas, tus costos y lo que tengas escrito de cómo operas. En la bienvenida viene la lista. ¿Te caen bien para el jueves?"*
 > *"Y agendamos la entrega: ¿el [día, una semana después] a esta hora, aquí mismo? Ahí lo vemos juntos."*
 
-**El mensaje de confirmación** *(WhatsApp · el mismo día, antes de dos horas · texto plano · lleva el kit adjunto · su "va" es la confirmación escrita)*
-> *[Nombre], gracias por hoy. Te mando tu bienvenida como Socio Fundador de Zenet: ahí viene lo que incluye tu mes 1, qué documentos mandarme antes del [día], los datos para la transferencia y lo que acordamos. Nos vemos el [fecha] para tu diagnóstico. ¿Va?*
+**El mensaje de confirmación** *(WhatsApp · el mismo día, antes de dos horas · texto plano · lleva el kit adjunto · la confirmación es su firma, en papel o electrónica)*
+> *[Nombre], gracias por hoy. Te mando tu bienvenida como Socio Fundador de Zenet: ahí viene lo que incluye tu primer mes, qué documentos mandarme antes del [día], los datos para la transferencia y lo que acordamos. Si la firmaste en la mesa, esta es tu copia; si no, la puedes firmar aquí mismo, electrónica. Nos vemos el [fecha] para tu diagnóstico.*
 
 **Reglas de tiempo y cobro** `[Borrador del fundador · 16-sep · viven en el kit, pág. 2]`: **el mes 1 empieza el día de la entrega del diagnóstico** (la semana entre el pago y la entrega es el arranque) · los meses siguientes corren de **fecha de corte** a fecha de corte (el día del mes de la entrega) · desde el mes 2 se paga **por adelantado en la fecha de corte, con cinco días de margen** y aviso dos días antes · si no llega, **el servicio se pausa, sin recargos**; a los **treinta días el lugar se libera y el precio de fundador se pierde** — la palanca es el precio fijo, no una multa (canon: sin cargos por mora · *acompañar, no abandonar*) · *"te vas cuando quieras: avisas y no se cobra el mes siguiente; el mes pagado no se reembolsa, salvo el mes 1"*.
 
-**El kit de bienvenida** *(dos páginas · PDF · ver §7)* — pág. 1 bienvenida · lo que incluye el mes 1 · fechas · qué mandar, como lo tengas · transferencia · pág. 2 *lo que acordamos* (precios · sin compromiso · la devolución · privacidad · firma opcional). **Reemplaza a la hoja de acuerdo y al contrato hasta que haya abogado.**
+**El kit de bienvenida** *(v0.3 · 21-oct · cuatro páginas carta · impreso y en PDF · ver §7)* — pág. 1 bienvenida (tu lugar de 5 · lo que incluye el primer mes · tus fechas) · pág. 2 qué mandar, como lo tengas · el pago con el monto a su medida · tu línea directa con Alan · págs. 3-4 *lo que acordamos*: 16 cláusulas en siete bloques (quiénes · qué recibes · cuánto pagas · cuándo empieza y cómo termina · tus datos · lo justo para los dos · vigencia) y las firmas. **Reemplaza a la hoja de acuerdo y al contrato hasta que haya abogado.**
 
 **El seguimiento de documentos** *(si no llegan el jueves · un solo mensaje, con motivo, sin reproche)*
 > *"[Nombre], ya tengo tu lugar y la fecha apartada para el [día]. Para llegar con tu diagnóstico listo necesito los documentos hoy o mañana — con fotos del celular es suficiente. ¿Te ayudo con algo?"*
@@ -261,7 +270,7 @@ Ahí él decide: **sigue** (mes 2 en adelante, y arranca la estandarización por
 
 ### Qué escucho y cuándo paso
 
-**Pago recibido + documentos recibidos + fecha de entrega fijada = arranque.** Se registra como *pagado* solo con la transferencia en la cuenta — no con el "va".
+**Pago recibido + documentos recibidos + fecha de entrega fijada = arranque.** Se registra como *pagado* solo con la transferencia en la cuenta — no con la firma.
 
 Si el pago no llega en 72 horas: **un solo mensaje** con motivo nuevo (*"ya tengo tu carta lista para meter — ¿me confirmas la transferencia para arrancar?"*). Si no llega, se registra como *intent no confirmado* y el hilo queda abierto, sin insistir.
 
@@ -316,7 +325,7 @@ La objeción **real** suele salir después de la primera: se pregunta *"¿y apar
 | 3 | **Sesión agendada** | Hay fecha, hora y lugar | Se hizo | fecha · quién va a estar (¿el que paga?) | — |
 | 4 | **Discovery hecho** | La sesión ocurrió | 3+ problemas con episodio + perfil ③/② → Pitch · si no, hilo abierto | los 5 problemas · perfil · lo que intentó · `08-learnings` | gerente/chef validan H1-H4 |
 | 5 | **Oferta dicha** | Se dijo el precio con el punto | Sí · no · pensarlo | precio dicho ✓ · reacción textual · el porqué | **solo el que paga** (H6·precio) |
-| 6 | **Sí (intent)** | Dijo sí conociendo precio y términos | "Va" escrito al kit de bienvenida | fecha del "va" | el que paga |
+| 6 | **Sí (intent)** | Dijo sí conociendo precio y términos | Kit de bienvenida firmado (papel o electrónica) | fecha de la firma | el que paga |
 | 7 | **Pagado** | Transferencia en la cuenta | Documentos recibidos + fecha de entrega | fecha de pago · CFDI ✓ | — |
 | 8 | **Diagnóstico entregado** | La sesión de entrega ocurrió | Sigue / pide su dinero | *"¿te dijo algo que no supieras?"* textual · decisión | el que paga |
 | 9 | **Socio Fundador activo** | Entró al mes 2 | Retención al mes 3 (GO/NO-GO · `02-programa` §4.3) | uso · check-ins semanales | — |
@@ -360,7 +369,7 @@ Más dos que cruzan todo: **cuántos son perfil ③** (columna existente) y **d�
 | 4 | **Guión de conversación** v0.6 (la sesión minuto a minuto) | ✅ · su §2 apunta a este doc para el cierre | `_templates/guion-conversacion-y-demo-fase-a.md` |
 | 4-5 Pitch | **La app** (Inicio · Estandarización · Manual) + el diagnóstico de ejemplo | ✅ / 🔜 | producto |
 | 5 Cierre | **Flyer de oferta** *(una cara)* — 3 beneficios · lista $4,000 tachada (8-oct; antes $3,000) / fundador $2,000 + IVA fijo desde el mes 1 (5 usuarios incluidos · extra $250; 8-oct) · 5 lugares · sin compromiso · devolución · QR | ✅ **16-sep** (media carta · QR → `go.zenetapp.com/flyer-sf` · *"Alan, el fundador, en tu operación cada semana"*) | `_templates/flyer-socio-fundador.html` → `_export/` |
-| 6 Sí | **Kit de bienvenida** *(2 págs)* — pág. 1 bienvenida · mes 1 · fechas · qué mandar como lo tengas · transferencia · pág. 2 lo que acordamos | ✅ **16-sep** (CLABE y facturación `[Provisional]`) | `_templates/kit-bienvenida-socio-fundador.html` → `_export/` |
+| 6 Sí | **Kit de bienvenida** *(v0.3 · 4 págs)* — págs. 1-2 bienvenida · primer mes · fechas · qué mandar como lo tengas · el pago con el monto a su medida · págs. 3-4 lo que acordamos (16 cláusulas) y firmas | ✅ **16-sep** · v0.3 **21-oct** (CLABE fuera del archivo) | `_templates/kit-bienvenida-socio-fundador.html` → `_export/` |
 | 7 Pagado | **CFDI** · cuenta dedicada | ⏳ contador | — |
 | 8 Entrega | **Su diagnóstico** (PDF + app) | ✅ el PDF ya corre | producto |
 | Todas | **Aviso de privacidad** | ✅ | `zenetapp.com/privacidad` |
