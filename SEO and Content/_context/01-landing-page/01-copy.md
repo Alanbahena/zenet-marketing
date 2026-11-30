@@ -1,10 +1,10 @@
 ---
 name: Landing page · copy por sección
-description: El copy de la landing de Zenet, sección por sección, en la voz de marca. v0.18 = landing v4.10 EN VIVO (16-oct): En concreto pasa a Cómo empiezas, con cinco pestañas animadas. v0.17 = landing v4.9 EN VIVO (14-oct): fuera El momento y El camino (guardadas en zenet-landing/lab/_secciones-retiradas-v4.9.html) y fuera Demo de la barra. v0.16 = landing v4.8 EN VIVO (14-oct): La solución va justo después de La realidad de hoy, solo con la etiqueta y el video «Zenet en acción» (horizontal y vertical 4:5); sale el video demo de Cómo trabaja y la caja del POS. v0.15 = landing v4.7 EN VIVO (12-oct): definición nueva aplicada, hero isométrico animado con sus textos y La realidad de hoy con escenas. v0.14 = definición nueva de Zenet decidida por el fundador (11-oct). v0.13 = plano de §6 En concreto con las etiquetas del flyer v0.22 (tag v4.6). v0.12 = §2/§3 intercambiadas: La realidad de hoy va justo después del hero con los tres problemas del flyer v0.22 y subtítulo nuevo; El momento pasa a §3 (tag v4.5). v0.11 = hero v4.4: definición con "tu inventario" y una 4ª etiqueta "Con menos trabajo a mano" (tag v4.4). v0.10 = §6 En concreto pasa a cinco pestañas con el plano del restaurante (2026-10-06 · tag v4.3). v0.9 = §3 La realidad de hoy baja de cinco problemas a tres, los mismos del flyer (2026-10-05 · tag v4.2). v0.8 = §4 Cómo trabaja pasa a ser el video demo, EN VIVO (2026-10-05 · tag v4.1). v0.7 = hero v4.0.2 EN VIVO (2026-10-05 · definición + tres etiquetas en la figura + remate debajo). v0.5 = el copy de la landing v4, COMPLETO EN PAPEL (10/10 secciones · 2026-09-09) — cifras de contexto en §2, Compras + Zenet en WhatsApp en la Etapa 1, cinco tarjetas en §6, la consulta como cierre de §5 con preguntas de por qué; escrito encima de la v0.4, que se conserva intacta. v0.4 = pasada del fundador sobre §3, §4, §5 y §7 (2026-09-02 · rama v3.3-copy, aprobada en pantalla, pendiente de animación + deploy). v0.3 = reestructura v3 COMPLETA EN PAPEL (arquitectura Sinek WHY→HOW→WHAT + raíz emocional "el caos no es el precio" · 10/10 secciones cerradas 2026-08-05). EN VIVO en zenetapp.com (tag v3.0 · 2026-08-07 · gate levantado por el fundador; onboarding + análisis real = deuda de producto). La v0.2 (= landing v2 EN VIVO en zenetapp.com) está congelada en _archive.
+description: El copy de la landing de Zenet, sección por sección, en la voz de marca. v0.19 = landing v4.11 → v4.13 EN VIVO en zenet.pro (29/30-nov): footer con Hablemos · Términos de uso · Aviso de privacidad y Zenet® (v4.11) · definición nueva del hero, "El sistema operativo con inteligencia artificial para la cocina y la administración de tu restaurante…" (v4.12) · en Cómo empiezas las hojas del diagnóstico se van cuando salen las tarjetas (v4.12.1) · íconos de la app y la foto de WhatsApp de Zenet en el chat (v4.13). v0.18 = landing v4.10 EN VIVO (16-oct): En concreto pasa a Cómo empiezas, con cinco pestañas animadas. v0.17 = landing v4.9 EN VIVO (14-oct): fuera El momento y El camino (guardadas en zenet-landing/lab/_secciones-retiradas-v4.9.html) y fuera Demo de la barra. v0.16 = landing v4.8 EN VIVO (14-oct): La solución va justo después de La realidad de hoy, solo con la etiqueta y el video «Zenet en acción» (horizontal y vertical 4:5); sale el video demo de Cómo trabaja y la caja del POS. v0.15 = landing v4.7 EN VIVO (12-oct): definición nueva aplicada, hero isométrico animado con sus textos y La realidad de hoy con escenas. v0.14 = definición nueva de Zenet decidida por el fundador (11-oct). v0.13 = plano de §6 En concreto con las etiquetas del flyer v0.22 (tag v4.6). v0.12 = §2/§3 intercambiadas: La realidad de hoy va justo después del hero con los tres problemas del flyer v0.22 y subtítulo nuevo; El momento pasa a §3 (tag v4.5). v0.11 = hero v4.4: definición con "tu inventario" y una 4ª etiqueta "Con menos trabajo a mano" (tag v4.4). v0.10 = §6 En concreto pasa a cinco pestañas con el plano del restaurante (2026-10-06 · tag v4.3). v0.9 = §3 La realidad de hoy baja de cinco problemas a tres, los mismos del flyer (2026-10-05 · tag v4.2). v0.8 = §4 Cómo trabaja pasa a ser el video demo, EN VIVO (2026-10-05 · tag v4.1). v0.7 = hero v4.0.2 EN VIVO (2026-10-05 · definición + tres etiquetas en la figura + remate debajo). v0.5 = el copy de la landing v4, COMPLETO EN PAPEL (10/10 secciones · 2026-09-09) — cifras de contexto en §2, Compras + Zenet en WhatsApp en la Etapa 1, cinco tarjetas en §6, la consulta como cierre de §5 con preguntas de por qué; escrito encima de la v0.4, que se conserva intacta. v0.4 = pasada del fundador sobre §3, §4, §5 y §7 (2026-09-02 · rama v3.3-copy, aprobada en pantalla, pendiente de animación + deploy). v0.3 = reestructura v3 COMPLETA EN PAPEL (arquitectura Sinek WHY→HOW→WHAT + raíz emocional "el caos no es el precio" · 10/10 secciones cerradas 2026-08-05). EN VIVO en zenetapp.com (tag v3.0 · 2026-08-07 · gate levantado por el fundador; onboarding + análisis real = deuda de producto). La v0.2 (= landing v2 EN VIVO en zenetapp.com) está congelada en _archive.
 type: seo-content
-last_updated: 2026-10-16
+last_updated: 2026-11-30
 status: active
-version: 0.18
+version: 0.19
 owner: Alan Bahena
 ---
 
@@ -18,7 +18,7 @@ owner: Alan Bahena
 >
 > | # | Sección v4 | Estado |
 > |---|---|---|
-> | 1 | Hero | ✅ **v4.0.2 EN VIVO (2026-10-05 · tag `v4.0.2`)** · definición + tres etiquetas en la figura + remate debajo · titular y CTA sin cambio |
+> | 1 | Hero | ✅ **v4.12 EN VIVO (2026-11-29 · tag `v4.12`)** · definición nueva (*"El sistema operativo con inteligencia artificial para la cocina y la administración…"*) · titular y CTA sin cambio · escena isométrica de la v4.7 |
 > | 2 | El momento — *"Lo que cambió"* *(NUEVA en §2 · el dominó + 2 anclas + la voz)* | ✅ cerrado (9-sep) · pendientes: fuente/nombre · `lab/` móvil |
 > | 3 | El problema — *La realidad de hoy* | ✅ **v4.2 EN VIVO (2026-10-05 · tag `v4.2`)** · tres problemas, los del flyer · titular, subtítulo y cierre sin cambio |
 > | 4 | El trato — *Cómo trabaja* | ✅ **v4.1 EN VIVO (2026-10-05 · tag `v4.1`)** · el video demo en lugar de los cinco pasos · POS y equipo en un solo bloque |
@@ -38,6 +38,64 @@ owner: Alan Bahena
 # — COPY v4 (v0.5 · en construcción) —
 
 > Las secciones de la v4 se escriben aquí, en orden de página, una por turno. Debajo de este bloque sigue **el copy v3.3 en vivo** (v0.4), intacto, como base e historia. Cuando la v4 se despliegue, la v0.4 se archiva completa.
+
+## v4.13 · Íconos y la foto de Zenet en el chat — ✅ EN VIVO (2026-11-30 · tag `v4.13`)
+
+Sin cambio de texto. El ícono de la pestaña y el del iPhone pasan a ser **los de la app** (`mi.zenet.pro`): el isotipo blanco sobre cuadro negro, que se invierte en modo oscuro; antes era una *z* blanca sobre verde. En *Cómo empiezas* (pestañas 3 y 5), la foto de **Zenet** en el chat pasa de la *z* a **la foto de perfil real de Zenet en WhatsApp**: el isotipo crema sobre el verde `#2E6E62`, la que eligió el fundador el 2-nov (Task 59). Ahí se usa la verde y no la negra porque la landing enseña a Zenet como contacto de WhatsApp. Esto **sustituye la regla de la v4.10** (*"el isotipo a 15 px no se lee → en tamaños chicos va la z"*): a 28 px el isotipo se lee bien.
+
+## v4.12.1 · Cómo empiezas, pestaña 1: las hojas se van — ✅ EN VIVO (2026-11-30 · tag `v4.12.1`)
+
+Sin cambio de texto. Las tres hojas del diagnóstico de ejemplo entran igual y **desaparecen cuando sale *Cómo está hoy*:** quedan solo las dos tarjetas. Antes se quedaban tenues al fondo. El fundador comparó las dos versiones y eligió esta porque se ve más limpia. El contexto de que todo sale de tu diagnóstico lo da la entrada de las hojas. El arreglo técnico (reinicios y parpadeo) está en `02-prototipo`.
+
+## v4.12 · 1. Hero — definición nueva — ✅ EN VIVO (2026-11-29 · tag `v4.12`)
+
+**Titular, sin cambio:** *El caos **no es el precio** de tener un restaurante.*
+
+**Definición:**
+
+> **El sistema operativo con inteligencia artificial para la cocina y la administración de tu restaurante. Carga el trabajo manual de tus compras, tu inventario, la ingeniería de costos, tus protocolos diarios y más.**
+
+Llevan espacio duro *"Carga el"*, *"la ingeniería"* y *"y más"*, para que en escritorio la segunda oración abra su propio renglón.
+
+**Qué cambia frente a la v4.7:**
+- Abre con **lo que Zenet es** (*el sistema operativo*): la categoría de la marca, dicha en la primera frase.
+- *"Back-of-house"* pasa a **"la cocina y la administración"**, las dos áreas del plano del flyer. La lista cae sola en ellas: compras, inventario y costos son administración; los protocolos son cocina.
+- Entra **"la ingeniería de costos"** (decisión del fundador: que se note el nivel profesional, que también dice *zenet.pro*).
+- Sale *"fácil de usar"*, y **"Zenet" ya no aparece en el texto**; queda en el logo.
+
+**Descartados en la sesión (29-nov), con razón:**
+- **"Automatiza"**: promete de más (los protocolos los ejecuta la gente) y choca con *Tú decides lo importante*. Se queda **"carga"**, el verbo de toda la página.
+- **"Inteligente" a secas**: ya vetado en el hero el 5-oct. *"Con inteligencia artificial"* sí, por la excepción de `vocabulario.md` v1.5.
+- **"Ingeniería de menú"**: necesita ventas por platillo, y Ventas sigue *En construcción* en *Cómo empiezas*.
+- **"Costos operativos"**: para el dueño incluye renta, nómina y luz; Zenet trabaja con compras y recetas.
+- **"Administración trasera"**: calco de *back-of-house*, no se dice así.
+- **"El costo y administración de tu operación e inventario"**: abstracto, y *"tu operación"* lo abarca todo.
+- **Cambiar el titular a *"El caos y el tiempo no son el precio…"***: el titular es la raíz emocional de la marca y pega por ser una sola idea; el tiempo ya va implícito en *"carga el trabajo manual"*.
+
+**A vigilar:**
+- *"Ingeniería de costos"* no es vocabulario del perfil ③; mi reserva quedó dicha. Si en las demos no se entiende, la alternativa probada es *"el costo de tus recetas"*.
+- **El flyer de primer toque ya no dice la misma definición.** Se alinea al reimprimirlo con `zenet.pro`.
+
+## v4.11 · Footer con los enlaces del sitio — ✅ EN VIVO (2026-11-29 · tag `v4.11`)
+
+Mismo footer en el inicio, `/terminos`, `/privacidad` y `/demo`:
+
+| Pieza | Copy |
+|---|---|
+| Logo + línea | *El sistema operativo del back-of-house de tu restaurante.* (sin cambio) |
+| Enlaces | **Hablemos** · **Términos de uso** · **Aviso de privacidad** |
+| Pie | *© 2026 Zenet® · Marca registrada ante el IMPI* (antes *© 2026 Zenet · Todos los derechos reservados.*) |
+
+**Decisiones:**
+- **"Aviso de privacidad"** en el footer, aunque la página se titule *Cómo cuidamos tus documentos*: es el nombre que la gente y la LFPDPPP reconocen al buscarlo.
+- **Zenet®:** pendiente desde que el IMPI otorgó el registro (14-sep). Es la misma línea del flyer de Socio Fundador.
+- **`/terminos`** existía desde el 2-nov (lo pidió Meta para la app de WhatsApp) y ninguna página lo enlazaba.
+
+**Fuera, a propósito:**
+- `/demo`: va a cambiar a *Diagnóstico*.
+- Correo de contacto y enlace para entrar a la app: el enlace a la app entra cuando `mi.zenet.pro` quede como dirección de la app (Task 64.7).
+
+`/hablemos` no cambia: tiene otro diseño y ya enlaza a la privacidad desde el formulario.
 
 ## v4.10 · Cómo empiezas (antes *En concreto*) — ✅ EN VIVO (2026-10-16 · tag `v4.10`, construida pestaña por pestaña con el fundador)
 
@@ -109,7 +167,7 @@ owner: Alan Bahena
 
 Texto sin cambio (el de la v4.5). Las figuras pasan a escenas del mismo restaurante del hero; los únicos textos dentro de los dibujos son los globos **Costos ↑** y **Margen ↓** de la tarjeta 02.
 
-## Definición de Zenet — ✅ DECIDIDA (2026-10-11) · ✅ aplicada en la landing v4.7 · ⏳ pendiente en el flyer
+## Definición de Zenet — ✅ DECIDIDA (2026-10-11) · ✅ aplicada en la landing v4.7 · ⏳ pendiente en el flyer *(en la landing la sustituye la de la v4.12, 29-nov)*
 
 > **Zenet es un sistema con inteligencia artificial, fácil de usar, que carga el trabajo manual del back-of-house de tu restaurante: desde tus compras, costos e inventario hasta tus protocolos diarios y más.**
 
