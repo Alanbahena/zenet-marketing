@@ -3,9 +3,9 @@ name: Scorecard — Fase A
 description: Los números de la Fase A en un solo lugar. Tres tablas con trabajos distintos — el tablero del gate (estado acumulado por hipótesis H1-H6 + las dos condiciones del gate A→B + cobertura por perfil), la serie semanal de hipótesis (una fila por semana, para ver la tendencia sin leer siete retros) y, desde la v0.5, el embudo de ventas (los nueve conteos de 12-proceso-de-ventas §6, una fila por semana, con acumulado). Instancia con datos reales del scorecard que 06-plan §6.2 define. Los números se escriben SOLO aquí; la bitácora 09 narra y apunta; 08-learnings guarda la evidencia citada por sesión. Se actualiza cada domingo en la retro.
 type: product-strategy
 research_stage: discovery-pre-PMF
-last_updated: 2026-10-19
+last_updated: 2026-10-26
 status: active
-version: 0.10
+version: 0.11
 owner: Alan Bahena
 ---
 
@@ -28,7 +28,7 @@ owner: Alan Bahena
 
 ---
 
-## 1. El tablero del gate *(al 2026-10-18 · 15 semanas de Fase A · contra el ICP de hipótesis de la Fase A · `11` §2.3)*
+## 1. El tablero del gate *(al 2026-10-25 · 16 semanas de Fase A · contra el ICP de hipótesis de la Fase A · `11` §2.3)*
 
 ### 1.1 Gate A→B — las dos condiciones, juntas
 
@@ -38,7 +38,7 @@ Cada fila de **(a)** es un **umbral sobre una o varias hipótesis de §1.2**; **
 |---|---|---|---|---|
 | **(a)** La propuesta de valor la reconocen suficientes personas del perfil correcto | H1 · H2 · H3 | 🟢 sobre ~5-8 conversaciones | **1 — Miguel (perfil ②)** · H1 🟢 dir. · H2 🟡 · H3 🟢 dir. · *Palermo (Ali, 9-oct) no suma: 2 de 6 calificadores (`08` #7)* | ✗ |
 | **(a)** **Hay de dónde extraer** — el análisis del producto corre con lo que el operador ya tiene y produce algo que reconoce como suyo *(experimento `11` §0.2)* | la hipótesis propia del ICP chico | ≥ 3 de las primeras 5 | **0 de 0** — Miguel tiene Excel+Word+Trello; el análisis no ha corrido con sus documentos | ⬜ |
-| **(a)** Compromisos **revelados** — hicieron algo: mandaron docs, dieron un intro, agendaron | H4 | ≥ 3-4 | **0** del ICP de Fase A · Miguel: abierto (el ask de docs no se hizo; la señal decisiva es qué hace con `/demo`) · *Carlos: 1, como señal de H4 fuera del ICP (perfil ①) — 7-oct: acordó mandar los documentos de Cacho · **llegaron completos (semana 12–18 oct)** y consiguió la reunión con los dueños (brunch del vie 23)* · Ali: no ofreció nada, pidió enero | ✗ |
+| **(a)** Compromisos **revelados** — hicieron algo: mandaron docs, dieron un intro, agendaron | H4 | ≥ 3-4 | **0** del ICP de Fase A · Miguel: abierto (el ask de docs no se hizo; la señal decisiva es qué hace con `/demo`) · *Carlos: 1, como señal de H4 fuera del ICP (perfil ①) — 7-oct: acordó mandar los documentos de Cacho · **llegaron completos (semana 12–18 oct)** y consiguió la reunión con los dueños (brunch del vie 23 · **los dueños no llegaron**; la presentación, con el diagnóstico de Cacho ya hecho, pasa a la semana del 2-nov)* · Ali: no ofreció nada, pidió enero | ✗ |
 | **(a)** Intent-to-join — *"quiero entrar al programa"*, **conociendo el precio y los términos** | H4 + H6·precio, al nivel del que paga | ≥ 1-2 | **0** — el soft-commit de Carlos sale con Alma Verde (decisión #2) | ✗ |
 | **(a)** El problema le cuesta algo hoy | H6 · pozo | no en 🔴 | 🟡 — cero cuantificaciones reveladas; Miguel *"realmente pagaría"* es declarado | ✓ |
 | **(b)** App V1 demostrable | readiness | — | ✅ **desde el 30-ago** (desktop + móvil · Task 28 verificada en producción) | ✓ |
@@ -67,7 +67,7 @@ Cada fila de **(a)** es un **umbral sobre una o varias hipótesis de §1.2**; **
 | ① Estandarizado / gran producción | ya documentado · Zenet extiende y mantiene | Carlos · Alma Verde (14-jul · 7-oct) | ✓ · **carril de producto · no suma al N** — feedback de la app + prueba del análisis con docs reales · vuelve como ICP al cumplirse `11` §0.4 |
 | ② Alta cocina / chef-dueño | preserva calidad y consistencia · *fine dining ≠ documentado* | Miguel Bahena (12-ago) · Ali García, Palermo (9-oct · gerente) | ✓ · **adyacente · suma al N** — Miguel sí; Palermo no (2 de 6 · dueño fuera de la operación) |
 | ②b Cafetería con cocina propia | entra si hay BoH que extraer | — | ✗ · sin sesión |
-| ③ **Independiente sin estandarizar** | **el centro** · Zenet extrae su sistema de lo que ya tiene | — | **✗ · 14ª semana en cero** |
+| ③ **Independiente sin estandarizar** | **el centro** · Zenet extrae su sistema de lo que ya tiene | — | **✗ · 16ª semana en cero** · primer candidato con visita por agendar: Jonathan Buelna (mariscos · 23-oct, IDEA MX) |
 | *(control)* bajo el beachhead | nada que extraer — pediría construcción | Juan Pablo (7-ago) | fuera · acota **por abajo** |
 
 ---
@@ -95,6 +95,7 @@ Cada fila de **(a)** es un **umbral sobre una o varias hipótesis de §1.2**; **
 | 28 sep–4 oct | 0 | 1 | 0 (13ª) | **0 → 0 → 0** (los seguimientos pasaron al 5-oct por decisión del fundador · 5 contactos de eventos en *Conversación*, que entran a ① cuando salga su WhatsApp) | 🟢 | ⬜ | 🟢 | 🟡 | 🟡 partido | 🟡 | No — 8ª consecutiva sin sesión agendada · **primera respuesta abierta en persona** (brunch: Carlos Lomelí · Daniel Betancourt, director de CANIRAC Jóvenes · vie: Juan Carlos Eguiluz, alta cocina, que delegó en su gerente Ali García · + Mike de Café La Lechuza, CANACO 22-sep) — todo declarado · flyer v0.16 impreso · spec del diagnóstico v1.4.1 · CLABE lista |
 | **5–11 oct** | **2** *(Carlos · Alma Verde ① · 7-oct · Ali · Palermo ②, gerente · 9-oct — ninguna suma al N)* | 1 | 0 (14ª) | **4 → 3** (Carlos · Juan Carlos · Ali; Ana no) | 🟢 | **🟡** | 🟢 | 🟡 | **🟢 dir.** | 🟡 | **Sí** — las primeras sesiones con operador desde agosto · **el precio dicho con el punto por primera vez** (2 gerentes que no pagan) · Alma Verde en soft-commit (documentos de Cacho → diagnóstico → Alma) · Palermo → enero · el N no se mueve · precio: lista $4,000, SF $2,000, 5 usuarios · landing v4.1–v4.6 y flyer v0.22 |
 | **12–18 oct** | 0 | 1 | 0 (15ª) | sin mensajes nuevos — solo los del plan (Carlos · Ana · Betuccini) · Ana contestó una vez y no siguió · Betuccini sin confirmar | 🟢 | 🟡 | 🟢 | 🟡 | 🟢 dir. | 🟡 | Parcial — **los documentos de Cacho llegaron** (compromiso revelado de Alma Verde, fuera del N) · **brunch con los dueños de Alma Verde el vie 23** · **CFDI confirmado** · 0 sesiones · landing v4.7–v4.10 y video «Zenet en acción» |
+| **19–25 oct** | 0 | 1 | 0 (16ª) | **0 → 0** (no salieron los del plan: Mike · Betuccini · Ana) · 2 contactos de evento en *Conversación* (Jonathan Buelna · Javier González, IDEA MX 23-oct) | 🟢 | 🟡 | 🟢 | 🟡 | 🟢 dir. | 🟡 | No — **los dueños de Alma Verde no llegaron** al brunch · **diagnóstico de Cacho hecho con documentos reales** (sin entregar) · 2 posibles SF declarados · paquete fundador decidido · flyer v0.3 · kit v0.3 · script v0.2 · tríptico v0.1 |
 
 *La columna **N ICP Fase A** se llamaba *N beachhead* hasta el 8-sep. Los valores históricos no cambian pero **cambia lo que significa el 1**: hasta el 31 ago–6 sep, 1 = Carlos, contra el beachhead anterior; desde el 7-13 sep, 1 = Miguel, contra el ICP de hipótesis de la Fase A (`11` §2.3). Las filas anteriores conservan su lectura.*
 
@@ -106,7 +107,7 @@ Cada fila de **(a)** es un **umbral sobre una o varias hipótesis de §1.2**; **
 
 **Qué cuenta cada columna:** los nueve conteos de `12` §6.2, en el orden del pipeline. Cada celda es **lo que pasó esa semana**; la última fila es **el acumulado desde el 14-sep**. **Conteos, no porcentajes** (`12` §6.3: con cinco lugares y diez mensajes, una tasa es ruido — lo que informa es en qué columna se para la gente). Una persona está en una sola etapa y avanza solo con evidencia: un *sí* sin precio dicho se queda en ④, no pasa a ⑥ · el *"va"* no es pago: ⑥ ≠ ⑦.
 
-**Metas ya escritas** (no nuevas): semana 14–20 sep → **≥ 10 en ① y ≥ 1 en ③** (retro 13-sep · **no se cumplió: 0 · 0**) · **semana 21–27 sep → las mismas** (retro 20-sep · **no se cumplió: 0 · 0**) · **semana 28 sep–4 oct → ≥ 1 en ③** (el café del brunch · retro 27-sep; la tanda, ≥ 10 en ①, pasa a la semana del 5-oct por decisión del fundador · **no se cumplió: 0**) · **semana 5–11 oct → ≥ 4 en ① y ≥ 1 en ③** (retro 4-oct, ajustada con el fundador · **se cumplió: 4 · 2**) · gate A→B → **5-8 en ④ · 3-4 compromisos revelados · 1-2 en ⑥** (`06-plan` §9.2 · §1.1) · la cohorte → **5 en ⑦**.
+**Metas ya escritas** (no nuevas): semana 14–20 sep → **≥ 10 en ① y ≥ 1 en ③** (retro 13-sep · **no se cumplió: 0 · 0**) · **semana 21–27 sep → las mismas** (retro 20-sep · **no se cumplió: 0 · 0**) · **semana 28 sep–4 oct → ≥ 1 en ③** (el café del brunch · retro 27-sep; la tanda, ≥ 10 en ①, pasa a la semana del 5-oct por decisión del fundador · **no se cumplió: 0**) · **semana 5–11 oct → ≥ 4 en ① y ≥ 1 en ③** (retro 4-oct, ajustada con el fundador · **se cumplió: 4 · 2**) · **semana 26 oct–1 nov → ≥ 2 en ① y ≥ 1 en ③** (Jonathan y Javier · la visita a Jonathan · retro 26-oct) · gate A→B → **5-8 en ④ · 3-4 compromisos revelados · 1-2 en ⑥** (`06-plan` §9.2 · §1.1) · la cohorte → **5 en ⑦**.
 
 | Semana | ① Contactados (env → vistos → resp) | ③ Sesiones (agend → hechas) | ④ Discovery → Pitch | ⑤ Ofertas dichas | ⑥ Síes | ⑦ Pagados | ⑧ Diagnósticos entregados | ⑨ Activos al mes 2 | de ellos, perfil ③ |
 |---|---|---|---|---|---|---|---|---|---|
@@ -116,6 +117,7 @@ Cada fila de **(a)** es un **umbral sobre una o varias hipótesis de §1.2**; **
 | 28 sep–4 oct | **0 → 0 → 0** — los seguimientos pasaron al 5-oct; los 5 contactos de eventos aún no cuentan en ① | 0 → 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
 | 5–11 oct | **4 → s/r → 3** — Carlos (Alma Verde) · Juan Carlos · Ali · Ana (sin respuesta), con el video de 2 min | **2 → 2** (Alma Verde 7-oct · Palermo 9-oct) | 0 — Alma Verde es perfil ①; Palermo, 2 de 6 | **2** — fuera de secuencia: el precio se dijo a dos gerentes que no pasan ④ | 0 | 0 | 0 | 0 | 0 |
 | 12–18 oct | **0 nuevos** — los del plan (Carlos · Ana · Betuccini) ya cuentan en la semana anterior · Betuccini sin confirmar | 0 → 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+| 19–25 oct | **0 → 0 → 0** — no salieron los del plan · Jonathan y Javier (IDEA MX) en *Conversación*, entran a ① con su WhatsApp | 0 → 0 — la presentación a los dueños de Alma Verde no ocurrió | 0 | 0 | 0 | 0 | 0 — el diagnóstico de Cacho está hecho pero no se entregó y es gratis: no cuenta | 0 | 0 |
 | **Σ desde el 14-sep** | **4 → s/r → 3** | **2 → 2** | **0** | **2** | **0** | **0** | **0** | **0** | **0** |
 
 *② Respondieron es la tercera cifra de ①; ⑧ y ⑨ arrancan vacías por diseño (`12` §6.2). Los días entre etapas se anotan en Notion, no aquí.*

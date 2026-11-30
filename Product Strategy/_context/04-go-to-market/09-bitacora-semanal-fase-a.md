@@ -2,9 +2,9 @@
 name: Bitácora semanal — Fase A
 description: Log corrido de las retros semanales de la Fase A (reclutamiento/validación de design partners). Una entrada por semana, la más reciente arriba, con formato fijo (foco previo · logros · qué funcionó · learnings · decisiones · scorecard H1-H6 · foco próxima semana). Carril: Notion ejecuta (Pipeline/tareas/Scorecard vivos) · esta bitácora recuerda (registro histórico agent-readable). Los learnings grandes gradúan a los docs canónicos (ICP/segmentación · learnings de validación `08` · decisions log de CLAUDE.md §4).
 type: product-strategy
-last_updated: 2026-10-19
+last_updated: 2026-10-26
 status: active
-version: 0.13
+version: 0.14
 owner: Alan Bahena
 ---
 
@@ -31,6 +31,57 @@ owner: Alan Bahena
 > ▸ 📊 Scorecard H1–H6 → delta de la semana + pointer a `10-scorecard-fase-a.md`
 > ▸ 🎯 Foco próxima semana
 > ```
+
+---
+
+## Semana 19–25 oct — "el diagnóstico de Cacho quedó listo, los dueños no llegaron, y el brunch dio dos posibles Socios Fundadores"
+
+**▸ Foco que traíamos** (plan del 19-oct): **Lun 19** retro → ✅ · mensajes a Mike, Betuccini y Ana → ❌ no salieron · **diagnóstico de Cacho con sus documentos reales → ✅** · **Mar 20** tríptico → ✅ **v0.1 cerrado** (la landing no se tocó) · **Mié 21** curso de CANIRAC → ❌ el fundador no pudo ir · análisis de precio → ✅ **decidido** (paquete fundador) · **Jue 22** propuesta, flyer de la oferta, kit y script → ✅ · impresión → 🟡 3 trípticos bien; después la impresora falló (las mangueras de color con aire) · diagnóstico de ejemplo con el camino empezando por facturas → ❌ · **Vie 23** brunch empresarial (IDEA MX) → ✅ fue, pero **los dueños de Alma Verde no llegaron** → ❌ la presentación quedó pendiente · **Sáb 24** Betuccini → ❌.
+
+**▸ 🏆 Logros**
+- **★★ Dos posibles Socios Fundadores en el brunch de IDEA MX.** Los dos pidieron que el fundador conozca su operación y les haga una demo en vivo:
+  - **Jonathan Buelna** — mariscos: casi un food truck, muy grande y con bastantes ventas, con su cocina a 100 m. El negocio es de sus papás; él lo opera y **quiere abrir otro restaurante con otra marca**. Toda la administración, a mano. Le interesó el programa Socio Fundador y pasó su contacto.
+  - **Javier González** — *Casa de la Glorieta* (nombre por confirmar), Ensenada: restaurante-bar de cerveza artesanal, hamburguesas y sándwiches, **con un socio**. Ingeniero de software y profesor de ciberseguridad en CETYS Ensenada. La administración, a mano. Dijo que también le interesa ser Socio Fundador.
+- **★★ El primer diagnóstico hecho con los documentos reales de un restaurante** (Cacho). Listo para enseñarse cuando se sienten los dueños.
+- **★ La oferta completa y alineada:** **paquete fundador** (21-oct: $2,000 + IVA por sucursal o CEDIS con 3 usuarios · extra $250 · lista $4,000 · lo de hoy no sube · lo nuevo, a la mitad) · flyer de la oferta v0.3 en carta · **kit de bienvenida v0.3** (4 páginas, 16 cláusulas, en tercera persona) · script de venta v0.2 · doc `12` v0.1.2 · **tríptico v0.1** impreso.
+- **Producto:** la sección de ventas y el onboarding, en curso.
+
+**▸ ✅ Qué funcionó**
+- **El tríptico sobre la mesa.** Los dueños ven qué es Zenet, qué hace y cómo, sin que el fundador lo explique todo. **La marca llama la atención** desde la primera vista.
+- **Mostrar cómo hacen hoy su operación y después cómo cambia con Zenet.** Ahí llega la sorpresa, y son ellos quienes dicen que hay mucho por mejorar.
+- **El formato abierto, otra vez.** Como el brunch del 29-sep: gente que no se conocía, y dos dueños.
+
+**▸ 💡 Learnings**
+1. **★★ El interés por quitarse el trabajo manual del back-of-house es real** — los dos dueños lo dijeron con sus propios ejemplos. Por ahora es **declarado**; la señal revelada es que acepten la visita y abran su operación.
+2. **★ Al principio leen a Zenet como "otro sistema" o un CRM**, hasta que ven lo que hace. El primer minuto tiene que decir **qué carga Zenet**, no que es un sistema.
+3. **★ La primera petición de producto de un dueño del perfil ③:** Jonathan preguntó cómo guarda Zenet **las preparaciones y el valor del inventario**. Respuesta honesta: todavía no está, y para eso es el programa Socio Fundador. Ya entra al producto (ver Decisiones).
+4. **★ La prioridad #1 dependía de que alguien llegara.** Cuando los dueños faltaron no había otra conversación agendada, y los tres mensajes del lunes no salieron. **Segunda semana sin mensajes nuevos.**
+
+**▸ 🔀 Decisiones**
+- **Paquete fundador y la regla de la mitad (21-oct)** — registrado en `02-programa` y CLAUDE.md §4. Se retira el candado de costos de terceros.
+- **Propuesta para Alma Verde (22-oct):** Cacho el primer mes; el centro de distribución desde el mes 2.
+- **Alma Verde, la semana del 2-nov** (decisión del fundador): esta semana no se le escribe a Carlos; un mensaje a los dueños ahora no funcionaría.
+- **Producto:** las **preparaciones entran en el onboarding**, como base que después usa Estandarización.
+- **Impresora:** no se usa hasta hacer la purga (descarga de tinta, solo color); mientras tanto, los materiales se imprimen fuera.
+- **El viernes 30, misión y visión** (2–3 h): la v1.1 es del 2-jun y desde entonces cambiaron la definición de Zenet, *"el caos no es el precio"*, *"carga el trabajo manual"*, el ICP de la Fase A y el antagonista.
+
+**▸ 📊 Scorecard H1–H6** — **0 sesiones** · N = 1 (Miguel) · perfil ③ en cero (16ª) · mensajes: **0 → 0** (no salieron los del plan) · **2 contactos de evento en *Conversación*** (Jonathan · Javier), que entran a ① cuando salga su WhatsApp · semáforos sin cambio (todo lo de la semana fue declarado) · el diagnóstico de Cacho **no cuenta en ⑧** (gratis, sin entregar) · scorecard v0.11 → `10-scorecard-fase-a.md`
+
+**▸ 🎯 Foco semana 26 oct–1 nov — convertir el brunch en visitas** *(ajustado con el fundador el 26-oct)*
+
+| Día | Ventas · entrada | Producto · preparación |
+|---|---|---|
+| **Lun 26** | Retro + scorecard · ★ **WhatsApp a Jonathan** con dos horarios para visitarlo esta semana | Ventas + onboarding |
+| **Mar 27** | **WhatsApp a Javier** con dos horarios para Ensenada · **último mensaje a Mike, Betuccini y Ana** con dos horarios cada uno; si no contestan, pausa | Preparaciones en el onboarding · **el camino del diagnóstico de ejemplo empezando por facturas** · purga de la impresora |
+| **Mié 28–Jue 29** | ★★ **Visita a Jonathan:** su operación + demo en vivo (script v0.2). En los primeros 10 min, sus calificadores: **quién decide y quién paga, él o sus papás**, y qué pasa con la marca nueva | Producto |
+| **Vie 30** | — | **Misión y visión** (2–3 h) |
+| **Dom 1** | Retro + scorecard | |
+
+**Mínimo de la semana:** fecha de visita con Jonathan · mensaje enviado a Javier · el diagnóstico de ejemplo corregido antes de la visita.
+
+**La señal de la semana:** la **primera sesión con un operador del perfil ③** en toda la Fase A.
+
+*▸ Pipeline: **Alma Verde en Soft-commit** (diagnóstico de Cacho listo · la presentación a los dueños pasa a la semana del 2-nov) · **entradas nuevas: Jonathan Buelna (mariscos) y Javier González (Ensenada), en Conversación** · Palermo pausado hasta enero · Betuccini, Ana y Mike: último mensaje esta semana · Daniel Betancourt, Carlos Lomelí y Miguel Bahena siguen en el CRM sin fecha · Miguel sigue siendo el único en el N.*
 
 ---
 
