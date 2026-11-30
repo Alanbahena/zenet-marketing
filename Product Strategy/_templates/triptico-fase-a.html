@@ -8,6 +8,7 @@ TRÍPTICO DE ZENET — Fase A · v0.1 (2026-10-20) · informativo, SIN precio (e
 Hoja carta horizontal, doblez en C (tipo carta). Dos páginas: 1 = por fuera, 2 = por dentro.
 Caras: por fuera [② solapa 3.625 in | ⑥ contraportada 3.6875 | ① portada 3.6875]
        por dentro [③ interior izq 3.6875 | ④ centro 3.6875 | ⑤ derecha 3.625 (se dobla hacia adentro)]
+Marcas de doblez (21-oct): rayitas grises de 0.16 in arriba y abajo de la pág. 2, en 3.6875 y 7.375 in.
 Margen de seguridad: 0.45 in en las orillas (la Canon G4110 no imprime los últimos ~4 mm) · 0.3 in a cada lado de los dobleces.
 Imprimir: doble cara, VOLTEAR POR EL LADO CORTO · papel mate · escala 100 %.
 Imágenes en _assets/triptico/ (capturas de la landing v4.10 a 3-4×: el restaurante del hero con las 4 píldoras que ya son ciertas, las escenas de La realidad de hoy y los dibujos de Cómo empiezas).
@@ -192,6 +193,9 @@ PDF: Chrome headless → _export/triptico/triptico_v01.pdf  (pdfinfo: Pages == 2
   .sheet{background:#fff}
   .alt{background:transparent}
   .easy{margin-top:.1in;font:500 10.5pt/1.3 var(--fb);color:var(--t7)}
+  /* marcas de doblez: solo por dentro (pág. 2), arriba y abajo, dentro del área que imprime la Canon */
+  .fold{position:absolute;width:0;height:.16in;border-left:.75pt solid #AEB9B5;z-index:5}
+  .fold.t{top:.2in}.fold.b{bottom:.2in}
 </style>
 </head>
 <body>
@@ -259,6 +263,7 @@ PDF: Chrome headless → _export/triptico/triptico_v01.pdf  (pdfinfo: Pages == 2
 
 <!-- ═══ PÁGINA 2 · POR DENTRO ═══ -->
 <div class="sheet">
+  <span class="fold t" style="left:3.6875in"></span><span class="fold b" style="left:3.6875in"></span><span class="fold t" style="left:7.375in"></span><span class="fold b" style="left:7.375in"></span>
 
   <!-- ③ LA SOLUCIÓN -->
   <div class="p w1 alt sol">
