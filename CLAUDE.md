@@ -33,6 +33,11 @@ If you're an AI agent reading this for the first time, jump to section 12 ("How 
 
 ## 2. Most Recent Work
 
+**As of 2026-12-22:**
+
+- **Cómo empezar con las seis áreas (22-dic · PR #5 de `zenet-landing`, mergeado por el fundador, sin tag):** *Ventas* en la radiografía, y *Ventas* y *Procesos* en *Tu operación en orden*. Doc `02-como-empezar` v0.1.1.
+- **Tríptico v0.2 (21-dic · `_templates/triptico-fase-a_v02-borrador.html` → `_export/triptico/triptico_v02.pdf`):** las dos caras nuevas, con `zenet.pro`. Interior: *La solución* y *Cómo funciona* (la radiografía · compras desde el día 1 · finanzas, mes por mes · inventario y pedidos, *En construcción* · el núcleo).
+
 **As of 2026-12-21:**
 
 - **Landing v4.14 EN VIVO: la página *Cómo empezar* sustituye a `/demo` (21-dic · tag `v4.14` · PR #4 de `zenet-landing`, mergeado por el fundador).** `zenet.pro/como-empezar`, *Hazle un chequeo a tu restaurante*: el diagnóstico como un chequeo con la radiografía animada del restaurante (por escrito / en la cabeza de alguien) → *No es otro sistema que hay que llenar* (el mismo día · la primera semana · después) → *Para empezar no necesitas* (cinco cosas tachadas · *Solo lo que ya tienes*) → *Si no te sirve, lo dejas* con el botón **Quiero mi chequeo**. `/demo` y `/demo.html` redirigen con 308. Entradas desde la landing: ***Cómo empezar* en la barra**, junto a *Hablemos*, y *Mira cómo funciona →* en la pestaña 01 de *Cómo empiezas*. *Hablemos* tiene una versión del chequeo (`?desde=chequeo`, con su propio asunto de correo). Sin el ícono de Instagram hasta que `@zenetpro` tenga publicaciones (falta la decisión del fundador). **Docs:** `02-demo/` pasó a **`02-como-empezar/`** con su doc nuevo **v0.1**; el de `/demo` v0.2 quedó en su `_archive/` · `01-copy` **v0.20** · `02-prototipo-y-diseno` **v4.14** · `03-hablemos` **v0.2**. Los labs `v13-chequeo.html` y `v13-hablemos.html` no están en git.

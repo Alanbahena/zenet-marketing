@@ -2,9 +2,9 @@
 name: Página Cómo empezar · estrategia y copy
 description: La página zenet.pro/como-empezar, "Hazle un chequeo a tu restaurante" — EN VIVO desde el 21-dic-2026 (tag v4.14). Sustituye a /demo, que ahora redirige aquí (308). Enseña cómo se empieza con Zenet: el diagnóstico como un chequeo con radiografía animada, que Zenet no es otro sistema que hay que llenar, que para empezar no necesitas nada más que lo que ya tienes, y que si no te sirve lo dejas. Qué trabajo hace, el copy verbatim, qué muestra cada animación, las decisiones con su porqué, las reglas técnicas que salieron y lo que falta. El doc de /demo (v0.2) está en _archive.
 type: seo-content
-last_updated: 2026-12-21
+last_updated: 2026-12-22
 status: active
-version: 0.1
+version: 0.1.1
 owner: Alan Bahena
 ---
 
@@ -79,7 +79,7 @@ La página hace tres trabajos, en orden:
 | Momento | Textos |
 |---|---|
 | 1 · Mandas lo que tienes | Los papeles: **Tu libreta · Tu menú · Tus facturas · Tu Excel**. Vuelan al núcleo de Zenet |
-| 2 · Zenet lo ve por dentro | La radiografía del restaurante. Leyenda: **Por escrito** (teal) · **En la cabeza de alguien** (durazno, con una cabeza). Por escrito: *Recetas · Inventario · Costos*. En la cabeza de alguien: *Compras · Procesos* |
+| 2 · Zenet lo ve por dentro | La radiografía del restaurante. Leyenda: **Por escrito** (teal) · **En la cabeza de alguien** (durazno, con una cabeza). Por escrito: *Recetas · Inventario · Costos · Ventas*. En la cabeza de alguien: *Compras · Procesos* |
 | 3 · Te pregunta, no supone | Chat: **Zenet** *El cierre de cocina, ¿lo tienes por escrito?* · **Tú** *Sí, en una libreta.* → la etiqueta pasa a **✓ Procesos · lo dijiste tú** |
 | 4 · Te dice por dónde empezar | Tarjeta **Tu diagnóstico:** **Food cost 34.6 %** · *Arriba del rango* · *Unos **$9,600 al mes** arriba del máximo* · **El mismo insumo, dos precios** · *Aguacate: $48 y $57 el kilo* · **Tus compras viven en la cabeza de alguien** · *Hoy se pasan a mano, factura por factura*. Abajo, en teal: **1 · Por dónde empezar · Empieza por tus compras** · *Mándale tus facturas por WhatsApp* |
 
@@ -94,7 +94,7 @@ En la escena: **Ejemplo · datos ficticios**.
 |---|---|---|
 | **El mismo día** | **Tu diagnóstico** | La tarjeta del chequeo en chico: *Food cost 34.6 % · Arriba del rango* y *1 · Empieza por tus compras* |
 | **La primera semana** | **Tus compras al día** | Una burbuja **Tú** con la foto de una factura → Zenet la lee → **Tus precios**: *Aguacate $57 / kg · Limón $32 / kg · Aceite $41 / L* → **✓ Revisado por ti** |
-| **Después** | **Tu operación en orden, área por área** | El restaurante se pone en orden área por área. Compras va primero y empieza en durazno, como en el chequeo |
+| **Después** | **Tu operación en orden, área por área** | El restaurante se pone en orden en seis áreas: *Compras · Recetas · Inventario · Costos · Ventas · Procesos*. Compras va primero y empieza en durazno, como en el chequeo |
 
 Pie: **Ejemplo · datos ficticios**.
 
@@ -152,6 +152,7 @@ Todas empiezan al entrar a la pantalla y se reinician al salir. Con *reduced mot
 | 15 | ***Te contesta Alan, el fundador*** | La misma promesa de *Hablemos* (decisión #5 de ese doc): se cae el día que deje de ser cierta |
 | 16 | **Las secciones 2 y 3 se repiten** (a pedido del fundador) | Quien llega a media animación la alcanza a ver completa. En celular la sección 2 corre por partes, porque dos partes reiniciándose a destiempo se veía revuelto |
 | 17 | **Cada escena con números dice *Ejemplo · datos ficticios*** | Misma regla de la landing. Cero colores de alerta |
+| 18 | **Las dos animaciones del restaurante llevan las seis áreas** (22-dic, idea del fundador · PR #5) | Son las mismas de la portada del tríptico v0.2. En la radiografía entra *Ventas*, por escrito: ya está en el reporte de su POS. En *Tu operación en orden* entran *Ventas* y *Procesos*. Procesos todavía no corre en Zenet: ahí describe el camino (*Después*), no pide nada |
 
 ---
 
