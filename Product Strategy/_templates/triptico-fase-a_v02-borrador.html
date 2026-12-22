@@ -1,0 +1,516 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<title>Tríptico · Zenet · v0.2 borrador</title>
+<!-- BORRADOR v0.2 (21-dic-2026): solo la cara exterior, con los textos del brief del fundador. La versión vigente sigue siendo triptico-fase-a.html (v0.1). -->
+<!--
+TRÍPTICO DE ZENET — Fase A · v0.1 (2026-10-20) · informativo, SIN precio (el precio va en el flyer de Socio Fundador).
+Hoja carta horizontal, doblez en C (tipo carta). Dos páginas: 1 = por fuera, 2 = por dentro.
+Caras: por fuera [② solapa 3.625 in | ⑥ contraportada 3.6875 | ① portada 3.6875]
+       por dentro [③ interior izq 3.6875 | ④ centro 3.6875 | ⑤ derecha 3.625 (se dobla hacia adentro)]
+Marcas de doblez (21-oct): rayitas grises de 0.16 in arriba y abajo de la pág. 2, en 3.6875 y 7.375 in.
+Margen de seguridad: 0.45 in en las orillas (la Canon G4110 no imprime los últimos ~4 mm) · 0.3 in a cada lado de los dobleces.
+Imprimir: doble cara, VOLTEAR POR EL LADO CORTO · papel mate · escala 100 %.
+Imágenes en _assets/triptico/ (capturas de la landing v4.10 a 3-4×: el restaurante del hero con las 4 píldoras que ya son ciertas, las escenas de La realidad de hoy y los dibujos de Cómo empiezas).
+QR: go.zenetapp.com/triptico (Hablemos) · go.zenetapp.com/triptico-video (video, #trato) — Dub, tag fisico, utm_source=triptico.
+PDF: Chrome headless → _export/triptico/triptico_v01.pdf  (pdfinfo: Pages == 2)
+-->
+<link href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@400;500;600&family=Onest:wght@500;600;700&display=swap" rel="stylesheet">
+<style>
+  :root{--off:#FFFCFA;--off2:#F9F4EF;--ch:#2B3738;--t7:#4B5E5E;--g3:#8C9A95;--g1:#D1DBD7;--ac:#2E6E62;--mint:#BFE2D9;--mint2:#E4F2EE;--peach:#F4DED0;--pe7:#8A5A3C;--fd:"Onest",sans-serif;--fb:"Hanken Grotesk",sans-serif}
+  @page{size:11in 8.5in;margin:0}
+  *{box-sizing:border-box}
+  html,body{margin:0;background:#E6E2DC}
+  body{font-family:var(--fb);color:var(--ch);line-height:1.36;-webkit-print-color-adjust:exact;print-color-adjust:exact}
+  .sheet{position:relative;width:11in;height:8.5in;background:var(--off);display:flex;margin:0 auto .3in;page-break-after:always;overflow:hidden}
+  @media print{html,body{background:none}.sheet{margin:0}}
+  .p{position:relative;height:100%;padding:.45in .3in;display:flex;flex-direction:column}
+  .w1{width:3.6875in}.w2{width:3.625in}
+  .sheet .p:first-child{padding-left:.45in}.sheet .p:last-child{padding-right:.45in}
+  .alt{background:var(--off2)}
+  p{margin:0}
+  .eb{font:600 6.8pt var(--fd);letter-spacing:.09em;text-transform:uppercase;color:var(--ac);margin-bottom:.07in}
+  h2{margin:0;font:700 14.5pt/1.12 var(--fd);letter-spacing:-.015em;text-wrap:balance}
+  h2 em{font-style:normal;color:var(--ac)}
+  .lead{font-size:8.4pt;color:var(--t7);margin-top:.08in}
+  .k{font:600 6.4pt var(--fd);letter-spacing:.08em;text-transform:uppercase;color:var(--g3);margin:.14in 0 .05in}
+
+  /* ① portada */
+  .cover{justify-content:space-between}
+  .logo{width:1.25in;height:auto;display:block}
+  .cover h1{margin:.32in 0 0;font:700 24pt/1.05 var(--fd);letter-spacing:-.025em;text-wrap:balance}
+  .cover h1 em{font-style:normal;color:var(--ac)}
+  .rest{position:relative;margin:.15in -.12in 0}
+  .rest img{display:block;width:100%;height:auto}
+  .pill{position:absolute;transform:translate(-50%,-135%);white-space:nowrap;font:600 6.2pt var(--fd);color:#fff;background:var(--ac);border-radius:99px;padding:.035in .075in;box-shadow:0 3px 7px -3px rgba(46,110,98,.6)}
+  .cta{display:flex;align-items:center;gap:.08in;font:600 9.2pt/1.25 var(--fd);color:var(--ac);border-top:1px solid var(--g1);padding-top:.12in}
+  .cta svg{flex:none;width:.2in;height:.2in}
+
+  /* ② solapa */
+  .pr{display:grid;grid-template-columns:.98in 1fr;gap:.11in;align-items:start;margin-top:.15in}
+  .pr img{width:100%;height:auto;border-radius:6px;border:1px solid rgba(43,55,56,.10);display:block}
+  .pr b{display:block;font:600 8.8pt/1.2 var(--fd);margin-bottom:.03in}
+  .pr b i{font-style:normal;color:var(--ac);margin-right:.04in}
+  .pr span{display:block;font-size:7.5pt;line-height:1.36;color:var(--t7)}
+  .dato{margin-top:.15in;background:var(--peach);border-radius:8px;padding:.1in .12in;font-size:7.6pt;line-height:1.38;color:#5E4130}
+  .dato strong{font:700 15pt/1 var(--fd);color:var(--pe7);display:block;margin-bottom:.03in;letter-spacing:-.01em}
+  .dato small{display:block;margin-top:.05in;font-size:6.4pt;color:var(--pe7)}
+
+  /* ③ la solución */
+  .def{font-size:8.2pt;color:var(--t7);margin-top:.08in}
+  .def b{color:var(--ch);font-weight:600}
+  .li{display:grid;grid-template-columns:.22in 1fr;gap:.07in;align-items:start;margin-top:.065in;font-size:7.7pt;line-height:1.35;color:var(--t7)}
+  .li i{font:700 7pt/.22in var(--fd);font-style:normal;text-align:center;width:.22in;height:.22in;border-radius:50%;background:var(--mint2);color:var(--ac)}
+  .li b{color:var(--ch);font-family:var(--fd);font-weight:600}
+  .gan .li i{background:var(--ac);color:#fff}
+  .qrb{margin-top:auto;display:grid;grid-template-columns:.85in 1fr;gap:.12in;align-items:center;background:#fff;border:1px solid rgba(46,110,98,.2);border-radius:10px;padding:.1in}
+  .qrb img{width:.85in;height:.85in;display:block}
+  .qrb b{display:block;font:600 9pt/1.2 var(--fd);color:var(--ac)}
+  .qrb span{font-size:7pt;color:var(--g3)}
+
+  /* ④ ⑤ cómo empiezas */
+  .st{margin-top:.13in}
+  .st img{display:block;width:100%;height:auto;border-radius:8px;border:1px solid rgba(43,55,56,.10)}
+  .st b{display:flex;align-items:center;gap:.06in;margin-top:.06in;font:600 8.8pt/1.2 var(--fd)}
+  .st b i{font-style:normal;color:var(--ac)}
+  .st span{display:block;font-size:7.4pt;line-height:1.34;color:var(--t7);margin-top:.025in}
+  .st span strong{color:var(--ch);font-weight:600}
+  .pc{font:600 5.4pt var(--fd);letter-spacing:.05em;text-transform:uppercase;color:var(--t7);background:#EDF3F1;border:1px solid rgba(46,110,98,.22);border-radius:99px;padding:.02in .06in;white-space:nowrap}
+  .ej{margin-top:auto;padding-top:.08in;font-size:6.2pt;color:var(--g3);text-align:right}
+
+  /* ⑥ contraportada */
+  .ben{margin-top:.1in}
+  .ben div{padding:.065in 0;border-top:1px solid var(--g1);font-size:7.6pt;color:var(--t7);line-height:1.34}
+  .ben div:first-child{border-top:0}
+  .ben b{display:block;font:600 8.4pt var(--fd);color:var(--ch)}
+  .fund{display:grid;grid-template-columns:.62in 1fr;gap:.11in;align-items:center;margin-top:.16in}
+  .fund img{width:.62in;height:.62in;border-radius:50%;object-fit:cover;object-position:50% 22%;display:block}
+  .fund b{display:block;font:600 8.6pt var(--fd)}
+  .fund small{display:block;font-size:6.8pt;color:var(--g3);margin-bottom:.03in}
+  .fund span{display:block;font-size:7.3pt;line-height:1.32;color:var(--t7)}
+  .hab{margin-top:auto;background:var(--ac);color:#fff;border-radius:12px;padding:.14in .14in .12in}
+  .hab h3{margin:0 0 .09in;font:700 11.5pt/1.15 var(--fd);letter-spacing:-.01em}
+  .hab .row{display:grid;grid-template-columns:.86in 1fr;gap:.12in;align-items:center}
+  .hab .qr{background:#fff;border-radius:6px;padding:.05in}
+  .hab .qr img{width:100%;height:auto;display:block}
+  .hab .c{font-size:7.6pt;line-height:1.55}
+  .hab .c b{font-family:var(--fd);font-weight:600}
+  .foot{margin-top:.11in;font-size:5.8pt;line-height:1.35;color:var(--g3);text-align:center}
+
+  /* v0.1 · ajustes de espacio (20-oct): la portada con el restaurante más grande; cada cara llena su alto */
+  .cover h1{font-size:26pt;margin-top:.36in}
+  .rest{margin:.1in -.42in 0 -.04in}
+  .pill{font-size:6.6pt}
+  .solapa .pr{grid-template-columns:1.12in 1fr;margin-top:.22in}
+  .solapa .pr span{font-size:7.9pt}
+  .solapa .pr b{font-size:9.2pt}
+  .solapa .dato{margin-top:.22in;font-size:7.9pt}
+  .contra h2{font-size:15.5pt}
+  .contra .lead{font-size:8.6pt;margin-top:.1in}
+  .contra .ben{margin-top:.16in}
+  .contra .ben div{font-size:8pt;padding:.085in 0}
+  .contra .ben b{font-size:8.9pt}
+  .contra .fund{grid-template-columns:.76in 1fr;margin-top:.24in}
+  .contra .fund img{width:.76in;height:.76in}
+  .contra .fund span{font-size:7.8pt}
+  .sol .def{font-size:8.5pt;margin-top:.1in}
+  .sol .k{margin-top:.24in}
+  .sol .li{font-size:8.1pt;margin-top:.085in}
+  .sol .qrb{margin-top:.28in}
+  .ce .lead{font-size:8.6pt}
+  .ce .st{margin-top:.24in}
+  .ce .st span,.cd .st span{font-size:7.9pt}
+  .ce .st b,.cd .st b{font-size:9.2pt}
+  .cd{justify-content:space-between}
+  .cd .st{margin-top:0}
+  em.pc{display:inline-block;font-style:normal;margin-top:.04in}
+
+  /* portada v2: el restaurante grande, pegado al titular, sobre un piso suave; el CTA abajo */
+  .cover{justify-content:flex-start}
+  .cover .rest{margin:.34in -.95in 0 -.06in}
+  .cover .rest::before{content:'';position:absolute;left:4%;right:8%;top:18%;bottom:-4%;border-radius:50%;background:radial-gradient(closest-side,rgba(191,226,217,.55),rgba(191,226,217,0));z-index:0}
+  .cover .rest img{position:relative;z-index:1}
+  .cover .pill{z-index:2;font-size:7pt}
+  .cover .cta{margin-top:auto}
+
+  /* portada v3: tres pisos parejos (logo + titular · el restaurante sobre su piso · la invitación) */
+  .cover{justify-content:space-between}
+  .cover h1{font-size:28pt;margin-top:.4in}
+  .cover .rest{margin:0 -.3in 0 -.04in}
+  .cover .rest::before{left:-2%;right:-2%;top:22%;bottom:-10%}
+  .cover .cta{margin-top:0}
+  .baj{margin-top:.16in;font:500 11pt/1.35 var(--fb);color:var(--t7);max-width:2.7in}
+
+  /* portada v4: números en el dibujo, las píldoras abajo como leyenda (la figura se ve completa) */
+  .cover .mk{position:absolute;z-index:2;transform:translate(-50%,-50%);width:.2in;height:.2in;border-radius:50%;background:var(--ac);color:#fff;font:700 7.2pt/.2in var(--fd);text-align:center;box-shadow:0 0 0 2px #fff,0 3px 6px -2px rgba(46,110,98,.6)}
+  .leg{display:flex;flex-wrap:wrap;gap:.07in .08in;margin-top:-.05in}
+  .leg span{display:inline-flex;align-items:center;gap:.06in;font:600 7.6pt var(--fd);color:var(--ac);background:var(--mint2);border:1px solid rgba(46,110,98,.2);border-radius:99px;padding:.04in .1in .04in .05in}
+  .leg i{font-style:normal;width:.17in;height:.17in;border-radius:50%;background:var(--ac);color:#fff;font:700 6.6pt/.17in var(--fd);text-align:center}
+  .leg{display:grid;grid-template-columns:1fr 1fr;gap:.07in}
+  .leg span{white-space:nowrap}
+
+  /* solapa v2: los bloques se reparten a lo alto, escenas más grandes y el puente hacia La solución */
+  .solapa{justify-content:space-between}
+  .solapa .pr{grid-template-columns:1.3in 1fr;margin-top:0}
+  .solapa .dato{margin-top:0}
+  .puente{display:flex;align-items:center;gap:.08in;font:600 9pt/1.25 var(--fd);color:var(--ac);border-top:1px solid var(--g1);padding-top:.12in}
+  .puente svg{flex:none;width:.2in;height:.2in}
+
+  /* contraportada v2: beneficios con ✓ (como Qué ganas) y "Cómo entras" antes de Hablemos */
+  .contra .ben2{margin-top:.14in}
+  .contra .ben2 .li{font-size:8pt;margin-top:.09in}
+  .contra .ben2 .li i{background:var(--ac);color:#fff}
+  .contra .entra .k{margin-top:.24in}
+  .contra .entra .li{font-size:8pt;margin-top:.075in}
+  .contra .hab{margin-top:auto}
+  .hab .qrl{margin-top:.05in;font:600 6pt var(--fd);color:#CFE8E0;text-align:center;white-space:nowrap}
+
+  /* la solución v2: se reparte a lo alto y cierra con la tarjeta del video (póster + QR) */
+  .sol{justify-content:space-between}
+  .sol .k{margin-top:0}
+  .vid{background:#fff;border:1px solid rgba(46,110,98,.2);border-radius:10px;overflow:hidden}
+  .vth{position:relative}
+  .vth img{display:block;width:100%;height:auto}
+  .play{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);width:.42in;height:.42in;border-radius:50%;background:var(--ac);color:#fff;display:grid;place-items:center;box-shadow:0 6px 14px -6px rgba(46,110,98,.8)}
+  .play svg{width:.2in;height:.2in;margin-left:.02in}
+  .vq{display:grid;grid-template-columns:.78in 1fr;gap:.11in;align-items:center;padding:.09in .1in}
+  .vq img{width:.78in;height:.78in;display:block}
+  .vq b{display:block;font:600 9pt/1.2 var(--fd);color:var(--ac);margin-bottom:.03in}
+  .vq span{display:block;font-size:7pt;line-height:1.35;color:var(--g3)}
+
+  /* cómo empiezas v2: las dos caras reparten sus bloques a lo alto */
+  .ce{justify-content:space-between}
+  .ce .st{margin-top:0}
+  .cd .ej{margin-top:.06in;padding-top:0}
+
+  .dev{display:grid;grid-template-columns:auto 1fr;gap:.12in;align-items:center;background:var(--mint2);border:1px solid rgba(46,110,98,.2);border-radius:10px;padding:.11in .13in}
+  .dev .ics{display:flex;gap:.06in;color:var(--ac)}
+  .dev .ics svg{height:.26in;width:auto}
+  .dev p{font-size:7.8pt;line-height:1.35;color:var(--t7)}
+  .dev b{color:var(--ch);font-family:var(--fd);font-weight:600}
+
+  /* impresión en opalina marfil (20-oct): sin fondos de cara y la hoja en blanco puro → la impresora no pone tinta de fondo y se ve el marfil del papel; un desfase en la doble cara no deja tiras */
+  .sheet{background:#fff}
+  .alt{background:transparent}
+  .easy{margin-top:.1in;font:500 10.5pt/1.3 var(--fb);color:var(--t7)}
+  /* marcas de doblez: solo por dentro (pág. 2), arriba y abajo, dentro del área que imprime la Canon */
+  .fold{position:absolute;width:0;height:.16in;border-left:.75pt solid #AEB9B5;z-index:5}
+  .fold.t{top:.2in}.fold.b{bottom:.2in}
+
+  /* ═══ v0.2 BORRADOR (21-dic) · cara exterior según el brief del fundador ═══ */
+  .causa{margin-top:.1in;font-size:8.4pt;line-height:1.4;color:var(--t7)}
+  .pns{display:flex;flex-direction:column;gap:.2in}
+  .pn{display:grid;grid-template-columns:.5in 1fr;gap:.1in;align-items:start}
+  .pn>i{font:700 23pt/.9 var(--fd);font-style:normal;letter-spacing:-.03em;color:var(--ac)}
+  .pn b{display:block;font:600 9.6pt/1.2 var(--fd);margin-bottom:.04in;text-wrap:balance}
+  .pn span{display:block;font-size:8.1pt;line-height:1.4;color:var(--t7)}
+  .solapa .d2{display:grid;grid-template-columns:auto 1fr;gap:.14in;align-items:center;padding:.12in .14in}
+  .d2 strong{font:700 33pt/.86 var(--fd);letter-spacing:-.04em;margin:0}
+  .d2 strong small{font:600 8pt/1 var(--fd);letter-spacing:0;margin:0 0 .05in}
+  .cover h1{margin-top:.3in;font-size:26pt}
+  .cover .baj{margin-top:.12in}
+  .div{position:relative;width:100%;border-radius:12px;overflow:hidden;background:var(--off2);border:1px solid rgba(43,55,56,.1)}
+  .div img{display:block;width:100%;height:auto}
+  .e{position:absolute;transform:translate(-50%,-50%);display:inline-flex;align-items:center;gap:.04in;white-space:nowrap;font:600 7pt/1 var(--fd);border-radius:99px;padding:.045in .08in .045in .06in}
+  .e svg{width:.1in;height:.1in;fill:none;stroke:var(--ac);stroke-width:1.9;stroke-linecap:round;stroke-linejoin:round}
+  .e.si{background:#DFF1EB;color:#1F5047;border:1px solid #DFF1EB}
+  .e.no{background:#24403C;color:#F8DCCB;border:1px dashed #F0C9B0}
+  .e u{width:.085in;height:.085in;border-radius:50%;border:1px dashed #F0C9B0}
+  .ley{display:flex;justify-content:flex-end;gap:.14in;margin-top:.08in;font-size:7pt;color:var(--t7)}
+  .ley span{display:inline-flex;align-items:center;gap:.05in}
+  .ley i{width:.09in;height:.09in;border-radius:50%;background:var(--ac)}
+  .ley i.n{background:none;border:1px dashed #C98F6C}
+  .val{display:grid;grid-template-columns:auto auto;justify-content:space-between;gap:.08in .1in}
+  .val span{display:flex;align-items:center;gap:.06in;font:600 7.6pt var(--fd);white-space:nowrap}
+  .val i{font:700 6.8pt/.19in var(--fd);width:.19in;height:.19in;border-radius:50%;background:var(--ac);color:#fff;text-align:center}
+
+  /* portada · 2ª ronda (21-dic): etiquetas repartidas, línea teal en los muros y los cuatro puntos en tarjetas */
+  .cover .baj{font-size:10.4pt;line-height:1.36;max-width:none;text-wrap:pretty}
+  .cover h1{margin-top:.26in}
+  .e.no{background:#FFF7F1;color:#7A4E39;border-color:#C98F6C}
+  .e.no u{border-color:#C98F6C}
+  .ley{display:grid;grid-template-columns:48.7% 1fr;gap:0}
+  .ley span{justify-content:center}
+  .cover .val{display:grid;grid-template-columns:1fr 1fr;gap:.08in}
+  .val div{display:flex;align-items:center;gap:.08in;background:#fff;border:1px solid rgba(46,110,98,.24);border-radius:9px;padding:.07in .08in}
+  .val i{flex:none;display:grid;place-items:center;width:.32in;height:.32in;border-radius:7px;background:var(--mint2)}
+  .val svg{width:.19in;height:.19in;fill:none;stroke:var(--ac);stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round}
+  .val b{font:600 7.9pt/1.2 var(--fd);color:var(--ch);text-wrap:balance}
+
+  /* portada · 3ª ronda: el restaurante completo (la versión dividida se descartó) */
+  .vb .e{z-index:3}
+  .vb .e.si{background:#fff;color:var(--ac);border:1px solid rgba(46,110,98,.45);box-shadow:0 3px 7px -4px rgba(46,110,98,.7)}
+
+  /* portada · 4ª ronda: etiquetas sin palomita (son áreas, no promesas) y los cuatro puntos sin cajas ni íconos */
+  .vb .e.si{padding:.05in .1in;font-size:7.4pt}
+  .cover .val{grid-template-columns:auto auto;justify-content:space-between;gap:.13in .1in}
+  .val p{font:600 8.8pt/1.15 var(--fd);color:var(--ch);border-left:2px solid var(--ac);padding:.02in 0 .02in .09in;white-space:nowrap}
+
+  /* contraportada · 2ª ronda: bloques repartidos a lo alto y QR más grande */
+  .contra .ben2{margin-top:.24in}
+  .contra .ben2 .li{font-size:8.2pt;margin-top:.1in;text-wrap:balance}
+  .contra .entra .li{font-size:7.9pt;margin-top:.085in}
+  .contra .ben2 .li:first-child{margin-top:0}
+  .contra .entra .li{align-items:center}
+  .contra .fund{margin-top:.29in}
+  .contra .entra .k{margin-top:.29in}
+  .hab .row{grid-template-columns:.98in 1fr;gap:.15in}
+  .hab .c{font-size:8pt;line-height:1.65}
+  .hab .qrl{font-size:6.8pt}
+
+  /* solapa · 2ª ronda: textos a dos o tres renglones; íconos en durazno (lo que pesa), el teal queda para Zenet */
+  .causa{font-size:9.6pt;line-height:1.38;margin-top:.12in;text-wrap:balance}
+  .pns{gap:.32in}
+  .pn{grid-template-columns:.5in 1fr;gap:.14in}
+  .pn b{font-size:10pt;margin-bottom:.05in;white-space:nowrap;letter-spacing:-.005em}
+  .pn span{font-size:8.9pt;line-height:1.42;text-wrap:balance}
+  .pn>i.ic{display:grid;place-items:center;width:.5in;height:.5in;border-radius:10px;background:var(--peach)}
+  .ic svg{width:.27in;height:.27in;fill:none;stroke:var(--pe7);stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round}
+  .solapa .d2 p{font-size:7.9pt;line-height:1.38}
+  .d2 p b{display:block;font:600 9.2pt/1.2 var(--fd);color:var(--pe7);margin-bottom:.03in}
+
+  /* ═══ cara interior v0.2 (21-dic): solo lo que ya corre; lo demás, en "Lo que sigue" ═══ */
+  .s2,.c2{justify-content:space-between}
+  .in h2{font-size:15.5pt}
+  .in .k{margin:0 0 .02in}
+  .s2 .li{font-size:8.5pt;line-height:1.38;margin-top:.1in;text-wrap:balance}
+  .paso>b{display:flex;gap:.06in;margin-top:.09in;font:600 10pt/1.2 var(--fd)}
+  .paso>b i{font-style:normal;color:var(--ac)}
+  .paso>span{display:block;margin-top:.03in;font-size:8.5pt;line-height:1.38;color:var(--t7);text-wrap:balance}
+  .lam{border:1px solid rgba(43,55,56,.1);border-radius:10px;background:var(--off2);overflow:hidden}
+  .lam.foto img{display:block;width:100%;height:auto}
+  .tj{background:#fff;border:1px solid rgba(43,55,56,.1);border-radius:8px;padding:.1in .12in}
+  .tj small{display:block;font:600 6.2pt var(--fd);letter-spacing:.06em;text-transform:uppercase;color:var(--g3);margin-bottom:.03in}
+  .tj p{display:flex;justify-content:space-between;align-items:center;gap:.06in;padding:.045in 0;border-bottom:1px solid #EDF0EE;font-size:7.6pt;white-space:nowrap}
+  .tj p:last-child{border-bottom:0}
+  .tj p b{font:600 7.6pt var(--fd)}.tj p em{font-style:normal;color:var(--t7)}
+  .dx{padding:.15in .3in}
+  .dx em{font:600 6.4pt var(--fd)!important;border-radius:99px;padding:.025in .08in}
+  .dx em.si{background:var(--mint2);color:var(--ac)!important}
+  .dx em.no{border:1px dashed #C98F6C;color:#7A4E39!important}
+  .dx strong{display:block;margin-top:.07in;background:var(--ac);color:#fff;border-radius:6px;padding:.055in .08in;font:600 7.6pt var(--fd);text-align:center}
+  .vt{display:grid;grid-template-columns:1fr 1.22fr;gap:.08in;padding:.12in}
+  .vt .tj{padding:.09in}
+  .num{font:700 13pt/1 var(--fd);letter-spacing:-.02em}
+  .bars{display:flex;align-items:flex-end;gap:.035in;height:.76in;margin-top:.07in}
+  .bars i{flex:1;height:100%;display:flex;flex-direction:column;justify-content:flex-end;font:500 5.4pt/1.3 var(--fd);font-style:normal;color:var(--g3);text-align:center}
+  .bars u{display:block;border-radius:2px 2px 0 0;background:var(--mint)}
+  .bars .hi u{background:var(--ac)}
+  .vt .tj p{font-size:7pt;padding:.06in 0;letter-spacing:-.01em}.vt .tj p b{font-size:7pt}
+  .chat{background:#ECE5DD;padding:0 .12in .13in;display:flex;flex-direction:column;gap:.065in}
+  .chat .top{display:flex;align-items:center;gap:.07in;margin:0 -.12in .03in;padding:.07in .12in;background:#fff}
+  .chat .top i{width:.22in;height:.22in;border-radius:50%;background:var(--ac);color:#fff;font:700 8pt/.21in var(--fd);font-style:normal;text-align:center}
+  .chat .top b{font:600 8.4pt var(--fd)}
+  .chat p{max-width:82%;border-radius:8px;padding:.06in .1in;font-size:8.2pt;line-height:1.35}
+  .chat .tu{align-self:flex-end;background:#D3EAE2;border-bottom-right-radius:2px}
+  .chat .ze{align-self:flex-start;background:#fff;border-bottom-left-radius:2px}
+  .chat .ze b{font-weight:600}
+  .viene{border:1px dashed rgba(46,110,98,.45);border-radius:10px;padding:.1in .12in}
+  .viene p{font-size:8.2pt;line-height:1.38;color:var(--t7);margin-top:.05in}
+  .viene p b{font-family:var(--fd);font-weight:600;color:var(--ch)}
+  .c2 .ej{margin:.09in 0 0;padding:0}
+  .s2 .causa b{font-weight:600;color:var(--ch)}
+  .s2 .vth{background:#FEFDFB}
+  .s2 .vth img{height:1.42in;object-fit:contain}
+  .d2 h4{grid-column:1/-1;margin:0 0 -.05in;font:600 10pt/1.2 var(--fd);color:var(--pe7)}
+  .s2 .gan .li b{display:block;font-size:9pt;margin-bottom:.015in}
+  .s2 .gan .li{margin-top:.13in;text-wrap:pretty}
+  .cf{justify-content:space-between}
+  .cf .t{display:flex;align-items:center;gap:.06in;font:600 10.4pt/1.2 var(--fd)}
+  .cf .t i{font-style:normal;color:var(--ac)}
+  .cf .t .pc{margin-left:auto;white-space:nowrap;font-size:5.6pt!important;padding:.02in .06in!important}
+  .cf .d{display:block;margin:.03in 0 .08in;font-size:8.5pt;line-height:1.36;color:var(--t7);text-wrap:pretty}
+  .cf .bx{padding:.1in}
+  .cf .cd{background:#fff;border:1px solid rgba(43,55,56,.09);border-radius:7px;padding:.08in .1in}
+  .cf h5{margin:0;font:600 6.8pt/1.25 var(--fd);color:var(--t7)}
+  .cf .qa p{padding:.055in 0;border-bottom:1px solid rgba(43,55,56,.09)}
+  .cf .qa p:first-child{padding-top:0}.cf .qa .u{border:0;padding-bottom:.04in}
+  .cf .qa small{display:block;font:500 7.4pt/1.3 var(--fb);color:var(--t7)}
+  .cf .qa b{font:600 9pt/1.25 var(--fd)}
+  .cien{display:flex;gap:2px;margin-bottom:.16in}
+  .cien i{position:relative;height:.25in;border-radius:3px;background:#D5E0DC;font:600 7.4pt/.25in var(--fd);font-style:normal;padding-left:.05in}
+  .cien .a{background:var(--peach);color:#7A4E39}.cien .z{background:var(--ac);color:#fff}
+  .cien u{position:absolute;left:0;top:.27in;text-decoration:none;white-space:nowrap;font:500 6.4pt/1.2 var(--fb);color:var(--t7)}
+  .cien .z u{left:auto;right:0}
+  .cmp{display:flex;align-items:center;gap:.05in}
+  .cmp small{display:block;font:600 6.6pt var(--fd);color:var(--ac);margin-bottom:.04in}
+  .cmp .an{width:1.1in;flex:none;align-self:stretch;display:flex;flex-direction:column}.cmp .an small{color:var(--pe7)}
+  .pila{width:1.24in;margin-left:-.1in!important;margin:auto 0}.fl{width:.18in;flex:none}
+  .cmp .ds{flex:1;min-width:0}.cmp .fl{margin-left:-.02in}.cmp .cd+.cd{margin-top:.05in}
+  .pv{display:flex;align-items:center;gap:.05in;margin-top:.04in;font-size:7.2pt;line-height:1.2}
+  .pv span{width:.5in}.pv i{flex:1;min-width:0;height:.07in;border-radius:9px;background:var(--mint2)}.pv u{display:block;height:100%;border-radius:9px;background:var(--ac)}.pv b{font:600 7.2pt var(--fd)}
+  .pr{display:flex;align-items:center;gap:.06in;margin-top:.02in}.pr svg{flex:1;height:.24in}.pr b{font:600 9.5pt var(--fd)}
+  .pr em{font:600 6.6pt var(--fd);background:var(--peach);color:#7A4E39;border-radius:9px;padding:.015in .05in}
+  .fin{display:flex;gap:.07in}.fin>*{flex:1}
+  .cf .er p,.cf .inv p{display:flex;align-items:baseline;line-height:1.25;justify-content:space-between;font-size:7.6pt;padding:.034in 0;border-bottom:1px solid rgba(43,55,56,.08)}
+  .cf .er b,.cf .inv p b{font:600 7.6pt var(--fd)}
+  .cf .er .tot{border:0;color:var(--ac);font-weight:600;padding-bottom:0}.cf .er .tot b{font-size:9pt}
+  .fr{display:flex;flex-direction:column;gap:.06in}.fr .cd{flex:1}
+  .fr small{display:block;margin-top:.03in}.fr strong{display:block;font:600 11pt/1.2 var(--fd);color:var(--ch)}.fr small{font-size:6.8pt;color:var(--t7)}
+  .dias{display:grid;grid-template-columns:repeat(15,1fr);gap:1.5px;margin-top:.04in}.dias i{height:.065in;border-radius:1px;background:#E3DFD9}.dias .g{background:var(--ac)}
+  .inv{display:flex;gap:.06in}.inv .cd{flex:1;padding:.07in}.inv svg{display:block;width:100%;margin-top:.09in}
+  .cf .inv p{font-size:6.9pt;padding:.025in 0}.cf .inv p b{font-size:6.9pt}
+  .ap{display:block;margin-top:.045in;background:var(--ac);color:#fff;border-radius:4px;text-align:center;font:600 6.6pt/.17in var(--fd)}
+  .sin{display:flex;gap:.16in;margin-top:.11in}
+  .sin span{display:flex;align-items:center;gap:.06in;font:600 8.6pt var(--fd);color:var(--ch);white-space:nowrap}
+  .sin svg{width:.27in;height:.27in;padding:.05in;border-radius:7px;background:var(--mint2);fill:none;stroke:var(--ac);stroke-width:2.1;stroke-linecap:round;stroke-linejoin:round}
+  .inv .cd{padding:.08in .09in!important;display:flex;flex-direction:column}
+  .inv .cd>strong:not(.ap){font:600 9.4pt/1.25 var(--fd)}
+  .inv .av{margin-top:auto;align-self:flex-start;font:600 6.8pt var(--fd);font-style:normal;background:var(--peach);color:#7A4E39;border-radius:9px;padding:.025in .07in;white-space:nowrap}
+  .inv svg{margin-top:.04in!important}
+  .fin .cd{padding:.065in .1in}.cf .er p{padding:.024in 0}.fr{gap:.05in}
+  .oc small{font-size:6.8pt;color:var(--t7);margin:.05in 0 .02in}
+  .cf .oc p{font-size:7.6pt!important;padding:.022in .05in!important;border:1px solid transparent!important;border-bottom-color:rgba(43,55,56,.08)!important}
+  .cf .oc p b{font-size:7.6pt!important}
+  .cf .oc .el{border:1px solid var(--ac)!important;border-radius:4px;background:var(--mint2)}
+  .oc .ap{margin-top:.07in!important;font-size:7.4pt!important;line-height:.2in!important}
+  .nuc{background:var(--ac);color:#fff;border-radius:10px;padding:.09in .14in .11in;text-align:center}
+  .nuc svg{display:block;width:90%;margin:0 auto}.nuc b{display:block;margin-top:.05in;font:600 11pt/1.2 var(--fd)}
+  .nuc p{margin-top:.03in;font-size:8.2pt;line-height:1.36;color:#E4F2EE;text-wrap:balance}
+  .cf .ej{margin:0;padding:0}
+  .w1.cf .cd{padding:.1in .11in}.w1.cf .pv{margin-top:.065in}
+</style>
+</head>
+<body>
+
+<!-- ═══ PÁGINA 1 · POR FUERA ═══ -->
+<div class="sheet">
+
+  <!-- ② SOLAPA · la realidad de hoy -->
+  <div class="p w2 alt solapa">
+    <div><p class="eb">La realidad de hoy</p>
+    <h2>Lo más caro de tu operación no se compra. <em>Se carga.</em></h2>
+    <p class="causa">Cada restaurante crece con su propia forma de operar. Funciona, pero alguien la carga todos los días.</p></div>
+    <div class="pns">
+      <div class="pn"><i class="ic"><svg viewBox="0 0 24 24"><circle cx="12" cy="7.5" r="3.8"/><path d="M4.5 20.5c.6-4.4 3.6-6.8 7.5-6.8s6.900 2.400 7.500 6.800"/></svg></i><div><b>Todo depende de 1&nbsp;a&nbsp;3&nbsp;personas</b><span>Recetas, proveedores y decisiones viven en su cabeza. Si una falta, ¿qué se rompe?</span></div></div>
+      <div class="pn"><i class="ic"><svg viewBox="0 0 24 24"><path d="M4 20l1-4.200L16.200 4.600a2 2 0 0 1 2.800 0l.4.400a2 2 0 0 1 0 2.800L8.200 19z"/><path d="M14 6.800l3.200 3.200M13 20h7"/></svg></i><div><b>Todo se hace a mano</b><span>Facturas, inventarios y Excel, renglón por renglón. Horas que nadie ve y errores que ensucian tus números.</span></div></div>
+      <div class="pn"><i class="ic"><svg viewBox="0 0 24 24"><path d="M3.500 6.500l6 6 4-4 7 8"/><path d="M20.500 11.500v5h-5"/></svg></i><div><b>Cada cambio se come tu margen</b><span>Sube un insumo y te enteras hasta el cierre de mes, cuando el dinero ya se fue.</span></div></div>
+    </div>
+    <div class="dato d2"><h4>El mercado está cambiando</h4><strong><small>Hasta</small>40%</strong><p>subieron la carne, los lácteos, las verduras, el jitomate y el aguacate en el primer semestre de 2026. El alza la absorbió el restaurante.<small>CANIRAC · El Imparcial, 12 ago 2026</small></p></div>
+    <p class="puente"><svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M16 10H5M9 5.5 4.5 10 9 14.5"/></svg>Este es el trabajo que Zenet carga contigo.</p>
+  </div>
+
+  <!-- ⑥ CONTRAPORTADA · socios fundadores + hablemos -->
+  <div class="p w1 contra">
+    <p class="eb">Socios Fundadores</p>
+    <h2>Forma parte de los primeros <em>Socios Fundadores</em> de Zenet.</h2>
+    <p class="lead">Un grupo pequeño de restaurantes que construyen Zenet junto a su fundador, con su operación real como guía.</p>
+    <div class="ben2">
+      <div class="li"><i>✓</i><span><b>El fundador contigo, cada semana:</b> en tu restaurante o por WhatsApp.</span></div>
+      <div class="li"><i>✓</i><span><b>Empezamos por lo que más te pesa:</b> tu operación decide qué se construye primero.</span></div>
+      <div class="li"><i>✓</i><span><b>Sin costo durante el piloto</b> y, después, precio de fundador.</span></div>
+    </div>
+    <div class="fund"><img src="_assets/triptico/alan.jpg" alt="Alan Bahena">
+      <div><b>Alan Bahena</b><small>Fundador de Zenet</small><span>De los sistemas de las grandes industrias, al back-of-house de tu restaurante.</span></div></div>
+    <div class="entra">
+      <p class="k">Cómo entras</p>
+      <div class="li"><i>1</i><span><b>Platicamos 20 minutos</b> de cómo opera tu restaurante.</span></div>
+      <div class="li"><i>2</i><span><b>Hacemos tu diagnóstico</b> con lo que ya tienes.</span></div>
+      <div class="li"><i>3</i><span><b>Decides si entras.</b> Sin compromiso.</span></div>
+    </div>
+    <div class="hab">
+      <h3>Si esto suena a tu restaurante, hablemos.</h3>
+      <div class="row"><div><div class="qr"><img src="_assets/triptico/qr-triptico.svg" alt="QR"></div><p class="qrl">Escanea y hablemos</p></div>
+        <div class="c"><b>WhatsApp</b> +52 664 194 6634<br>alan@zenet.pro<br><b>zenet.pro</b></div></div>
+    </div>
+    <p class="foot">© 2026 Zenet® · Marca registrada ante el IMPI<br>Programa limitado a los primeros Socios Fundadores</p>
+  </div>
+
+  <!-- ① PORTADA -->
+  <div class="p w1 cover">
+    <div>
+      <img class="logo" src="../../Branding/_context/assets/logos/zenet-imagotipo-carbon.svg" alt="Zenet">
+      <h1>El caos <em>no es el precio</em> de tener un restaurante.</h1>
+      <p class="baj">Zenet simplifica tu back-of-house para que tu equipo se enfoque en la experiencia y en lo que realmente importa.</p>
+    </div>
+    <div class="rest vb"><img src="_assets/triptico/restaurante.png" alt="">
+      <span class="e si" style="left:16%;top:17%">Recetas</span><span class="e si" style="left:13%;top:76%">Ventas</span><span class="e si" style="left:57%;top:14%">Inventarios</span><span class="e si" style="left:84%;top:36%">Compras</span><span class="e si" style="left:76%;top:84%">Procesos</span><span class="e si" style="left:47%;top:91%">Costos</span>
+    </div>
+    <div class="val"><p>Compras al día</p><p>Precios bajo control</p><p>Aprende de tu operación</p><p>Crece contigo</p></div>
+    <p class="cta"><span>Descubre qué puede hacer Zenet por tu administración</span><svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 10h11M11 5.5 15.5 10 11 14.5"/></svg></p>
+  </div>
+</div>
+
+
+<!-- ═══ PÁGINA 2 · POR DENTRO ═══ -->
+<div class="sheet in">
+  <span class="fold t" style="left:3.6875in"></span><span class="fold b" style="left:3.6875in"></span><span class="fold t" style="left:7.375in"></span><span class="fold b" style="left:7.375in"></span>
+  <!-- ③ LA SOLUCIÓN -->
+  <div class="p w1 s2">
+    <div><p class="eb">La solución</p>
+    <h2>Zenet carga el trabajo. <em>Tú decides lo importante.</em></h2>
+    <p class="causa">El sistema operativo con inteligencia artificial para la cocina y la administración de tu restaurante. <b>Aprende de tu operación y crece contigo.</b></p></div>
+    <div><p class="k">Qué hace</p>
+      <div class="li"><i>1</i><span><b>Parte de lo que ya tienes:</b> lee tus facturas, reportes y recetas. No empiezas de cero.</span></div>
+      <div class="li"><i>2</i><span><b>Lo pone en orden:</b> tus compras, precios y ventas. Tú confirmas antes de guardar.</span></div>
+      <div class="li"><i>3</i><span><b>Lo mantiene al día:</b> con cada factura y cada reporte nuevo.</span></div>
+      <div class="li"><i>4</i><span><b>Aprende de tu operación:</b> se ajusta a tu forma de trabajar y te ayuda a mejorarla.</span></div></div>
+    <div class="gan"><p class="k">Qué ganas</p>
+      <div class="li"><i>✓</i><span><b>Claridad y una operación en orden</b>Sabes qué pagas, qué vendes y cómo va tu restaurante, sin depender de la memoria de una persona.</span></div>
+      <div class="li"><i>✓</i><span><b>Menos talacha y números confiables</b>Lo que tomaba horas en Excel, ahora toma minutos. Zenet revisa las sumas y te avisa si una factura se repite.</span></div>
+      <div class="li"><i>✓</i><span><b>El dinero deja de irse en silencio</b>Te apoyas en la experiencia de Zenet en finanzas y procesos para aumentar tu margen de utilidad.</span></div></div>
+    <div class="vid">
+      <div class="vq"><img src="_assets/triptico/qr-triptico-video.svg" alt="QR"><div><b>Mira a Zenet en acción</b><span>Un video de 1 minuto. Escanea el código.</span></div></div>
+    </div>
+  </div>
+
+  <!-- ④ CÓMO FUNCIONA · centro -->
+  <div class="p w1 cf">
+    <div><p class="eb">Cómo funciona</p>
+    <h2>Empieza con lo que ya tienes. <em>Zenet hace el resto contigo.</em></h2>
+    <div class="sin"><span><svg viewBox="0 0 24 24"><path d="M7 18.5h10a4 4 0 0 0 .7-7.9A6 6 0 0 0 6.2 10 4.3 4.3 0 0 0 7 18.5Z"/></svg>Sin instalar nada</span><span><svg viewBox="0 0 24 24"><rect x="4" y="4" width="16" height="11" rx="2"/><path d="M9 20h6M12 15v5M8.5 9.5l2.3 2.3 4.7-4.6"/></svg>Sin cambiar tu POS</span></div></div>
+    <div class="st"><b class="t"><i>01</i>La radiografía de tu restaurante</b>
+      <span class="d">Tu diagnóstico inicial responde lo que más te importa, con tus propios números.</span>
+      <div class="lam bx"><div class="cd qa">
+        <p><small>¿Dónde se me va el dinero?</small><b>$7,050 al mes de insumos arriba del techo</b></p>
+        <p><small>¿Por qué vendo y no veo utilidad?</small><b>Empiezas a ganar hasta el día 29</b></p>
+        <p><small>¿Cómo estoy frente a otros como el mío?</small><b>Una sucursal, en rango; la otra, por ajustar</b></p>
+        <p class="u"><small>De cada $100 que vendes</small></p>
+        <div class="cien"><i style="flex:34.6" class="a">$35<u>Insumos</u></i><i style="flex:28.4">$28<u>Nómina</u></i><i style="flex:15.2">$15<u>Renta</u></i><i style="flex:15.7">$16<u>Gastos</u></i><i style="flex:9" class="z">$6<u>Te queda</u></i></div>
+      </div></div></div>
+    <div class="st"><b class="t"><i>02</i>Tus compras, desde el día 1</b>
+      <span class="d">Toma foto de tus facturas y tickets y súbelos en segundos. Zenet los lee y tú confirmas.</span>
+      <div class="lam bx cmp"><div class="an"><small>Hoy</small><svg viewBox="0 0 150 150" class="pila"><g transform="translate(20 34) rotate(-17)"><rect width="62" height="88" rx="3" fill="#FBF3EC" stroke="#CDB9A8" stroke-width="1.2"/><rect x="9" y="8" width="22" height="4.5" rx="2" fill="#B98E72"/><rect x="9" y="18" width="40" height="3" rx="1.5" fill="#D9CFC6"/><rect x="9" y="28" width="30" height="3" rx="1.5" fill="#D9CFC6"/><rect x="9" y="38" width="36" height="3" rx="1.5" fill="#D9CFC6"/><rect x="9" y="48" width="26" height="3" rx="1.5" fill="#D9CFC6"/><rect x="9" y="58" width="38" height="3" rx="1.5" fill="#D9CFC6"/><rect x="33" y="73" width="20" height="5" rx="2" fill="#8A5A3C"/></g><g transform="translate(74 18) rotate(14)"><rect width="62" height="88" rx="3" fill="#FBF3EC" stroke="#CDB9A8" stroke-width="1.2"/><rect x="9" y="8" width="22" height="4.5" rx="2" fill="#B98E72"/><rect x="9" y="18" width="40" height="3" rx="1.5" fill="#D9CFC6"/><rect x="9" y="28" width="30" height="3" rx="1.5" fill="#D9CFC6"/><rect x="9" y="38" width="36" height="3" rx="1.5" fill="#D9CFC6"/><rect x="9" y="48" width="26" height="3" rx="1.5" fill="#D9CFC6"/><rect x="9" y="58" width="38" height="3" rx="1.5" fill="#D9CFC6"/><rect x="33" y="73" width="20" height="5" rx="2" fill="#8A5A3C"/></g><g transform="translate(38 40) rotate(-6)"><rect width="62" height="88" rx="3" fill="#fff" stroke="#CDB9A8" stroke-width="1.2"/><rect x="9" y="8" width="22" height="4.5" rx="2" fill="#B98E72"/><rect x="9" y="18" width="40" height="3" rx="1.5" fill="#D9CFC6"/><rect x="9" y="28" width="30" height="3" rx="1.5" fill="#D9CFC6"/><rect x="9" y="38" width="36" height="3" rx="1.5" fill="#D9CFC6"/><rect x="9" y="48" width="26" height="3" rx="1.5" fill="#D9CFC6"/><rect x="9" y="58" width="38" height="3" rx="1.5" fill="#D9CFC6"/><rect x="33" y="73" width="20" height="5" rx="2" fill="#8A5A3C"/></g><g transform="translate(72 46) rotate(9)"><rect width="62" height="88" rx="3" fill="#FFFDFB" stroke="#CDB9A8" stroke-width="1.2"/><rect x="9" y="8" width="22" height="4.5" rx="2" fill="#B98E72"/><rect x="9" y="18" width="40" height="3" rx="1.5" fill="#D9CFC6"/><rect x="9" y="28" width="30" height="3" rx="1.5" fill="#D9CFC6"/><rect x="9" y="38" width="36" height="3" rx="1.5" fill="#D9CFC6"/><rect x="9" y="48" width="26" height="3" rx="1.5" fill="#D9CFC6"/><rect x="9" y="58" width="38" height="3" rx="1.5" fill="#D9CFC6"/><rect x="33" y="73" width="20" height="5" rx="2" fill="#8A5A3C"/></g><g transform="translate(48 52) rotate(2)"><rect width="62" height="88" rx="3" fill="#fff" stroke="#CDB9A8" stroke-width="1.2"/><rect x="9" y="8" width="22" height="4.5" rx="2" fill="#B98E72"/><rect x="9" y="18" width="40" height="3" rx="1.5" fill="#D9CFC6"/><rect x="9" y="28" width="30" height="3" rx="1.5" fill="#D9CFC6"/><rect x="9" y="38" width="36" height="3" rx="1.5" fill="#D9CFC6"/><rect x="9" y="48" width="26" height="3" rx="1.5" fill="#D9CFC6"/><rect x="9" y="58" width="38" height="3" rx="1.5" fill="#D9CFC6"/><rect x="33" y="73" width="20" height="5" rx="2" fill="#8A5A3C"/></g></svg></div>
+        <svg class="fl" viewBox="0 0 20 20"><path d="M3 10h13M11 5l5 5-5 5" fill="none" stroke="#2E6E62" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        <div class="ds"><small>Con Zenet</small>
+          <div class="cd"><h5>De cada $100 que compras</h5>
+            <div class="pv"><span>Mariscos</span><i><u style="width:100%"></u></i><b>$46</b></div>
+            <div class="pv"><span>Verduras</span><i><u style="width:67%"></u></i><b>$31</b></div>
+            <div class="pv"><span>Abarrotes</span><i><u style="width:50%"></u></i><b>$23</b></div></div>
+          <div class="cd"><h5>Aguacate, por kilo</h5><div class="pr"><svg viewBox="0 0 70 26"><path d="M3 21 18 19 33 16 48 12 66 5" fill="none" stroke="#2E6E62" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/><circle cx="66" cy="5" r="3" fill="#2E6E62"/></svg><b>$57</b><em>+12%</em></div></div>
+        </div></div></div>
+  </div>
+
+  <!-- ⑤ CÓMO FUNCIONA · derecha (se dobla hacia adentro) -->
+  <div class="p w2 cf">
+    <div class="st"><b class="t"><i>03</i>Tus finanzas, mes por mes</b>
+      <span class="d">Tus compras, ventas, nómina y gastos se vuelven tu estado de resultados.</span>
+      <div class="lam bx fin">
+        <div class="cd er"><h5>Noviembre</h5><p><span>Ventas</span><b>$487,604</b></p><p><span>Insumos</span><b>34%</b></p><p><span>Nómina</span><b>32%</b></p><p><span>Renta y gastos</span><b>27%</b></p><p class="tot"><span>Te quedaron</span><b>$35,517</b></p></div>
+        <div class="fr"><div class="cd"><h5>Empezaste a ganar</h5><strong>el día 27</strong><div class="dias"><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class="g"></i><i class="g"></i><i class="g"></i><i class="g"></i></div></div>
+        <div class="cd"><h5>Venta por persona</h5><strong>$32,507</strong><small>15 personas</small></div></div>
+      </div></div>
+    <div class="st"><b class="t"><i>04</i>Inventario y pedidos<em class="pc">En construcción</em></b>
+      <span class="d">Zenet calcula qué y cuánto te va a faltar, arma la orden y compara precios. Tú solo apruebas.</span>
+      <div class="lam bx inv">
+        <div class="cd"><h5>Pronóstico de inventario</h5><strong>Camarón</strong>
+          <svg viewBox="0 0 140 112" font-family="Hanken Grotesk" font-size="9.4"><path d="M4 8 24 22 44 34 64 48V94H4Z" fill="#E4F2EE"/><path d="M4 74H136" stroke="#C98F6C" stroke-width="1.2" stroke-dasharray="3 2.5"/><text x="136" y="69" text-anchor="end" fill="#8A5A3C">Mínimo</text><path d="M4 8 24 22 44 34 64 48" fill="none" stroke="#2E6E62" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/><path d="M64 48 82 61 100 74 118 86" fill="none" stroke="#2E6E62" stroke-width="2.2" stroke-dasharray=".5 4.2" stroke-linecap="round"/><path d="M4 94H136" stroke="#D1DBD7"/><circle cx="64" cy="48" r="4" fill="#2E6E62"/><circle cx="100" cy="74" r="4.4" fill="#fff" stroke="#8A5A3C" stroke-width="2.2"/><g fill="#4B5E5E" text-anchor="middle"><text x="64" y="107">Hoy</text><text x="100" y="107">Jueves</text></g></svg>
+          <em class="av">Pide antes del jueves</em></div>
+        <div class="cd oc"><h5>Orden de compra</h5><strong>Camarón · 18 kg</strong>
+          <small>Compara, por kilo</small>
+          <p><span>Proveedor 1</span><b>$198</b></p><p class="el"><span>Proveedor 2</span><b>$185</b></p><p><span>Proveedor 3</span><b>$204</b></p>
+          <strong class="ap">✓ Tú apruebas</strong></div>
+      </div></div>
+    <div class="nuc">
+      <svg viewBox="0 0 300 92"><g fill="none" stroke="#8FC3B6" stroke-width="1.3"><path d="M84 22C115 22 112 46 128 46M84 70C115 70 112 46 128 46M216 22C185 22 188 46 172 46M216 70C185 70 188 46 172 46"/></g>
+        <g fill="#3E7F72"><rect x="6" y="9" width="78" height="26" rx="13"/><rect x="6" y="57" width="78" height="26" rx="13"/><rect x="216" y="9" width="78" height="26" rx="13"/><rect x="216" y="57" width="78" height="26" rx="13"/></g>
+        <g fill="#fff" font-family="Onest" font-weight="600" font-size="11.5" text-anchor="middle"><text x="45" y="26">Compras</text><text x="45" y="74">Ventas</text><text x="255" y="26">Finanzas</text><text x="255" y="74">Inventario</text></g>
+        <circle cx="150" cy="46" r="38" fill="#fff" opacity=".14"/><circle cx="150" cy="46" r="30" fill="#fff"/><text x="150" y="50.5" text-anchor="middle" font-family="Onest" font-weight="700" font-size="14" fill="#2E6E62">Zenet</text></svg>
+      <b>Todo desde un solo núcleo.</b>
+      <p>Arma tus reportes y gráficas, aprende y mejora tu operación contigo. Pregúntale por WhatsApp o en la app.</p></div>
+    <p class="ej">Ejemplos con datos ficticios</p>
+  </div>
+</div>
+</body>
+</html>
