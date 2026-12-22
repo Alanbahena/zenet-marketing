@@ -1,10 +1,10 @@
 ---
 name: Página /hablemos · estrategia y copy
-description: La página /hablemos de zenetapp.com — EN VIVO (v0.4 · tag v3.2 · 20-ago-2026). Formulario de 3 pasos escalados por intimidad con panel de marca. Qué trabajo hace, las decisiones canónicas, el copy verbatim de los tres pasos (panel · etiquetas · placeholders · legal · éxito), el payload que llega por correo y cómo se lee un envío contra los criterios de ICP. El diseño y la mecánica viven en 02-prototipo-y-diseno §9.b.
+description: La página /hablemos (zenet.pro/hablemos) — EN VIVO (v0.4 · tag v3.2 · 20-ago-2026). v0.2 del doc (21-dic): la versión del chequeo, ?desde=chequeo, que abre el botón Quiero mi chequeo de la página Cómo empezar (tag v4.14). Formulario de 3 pasos escalados por intimidad con panel de marca. Qué trabajo hace, las decisiones canónicas, el copy verbatim de los tres pasos (panel · etiquetas · placeholders · legal · éxito), el payload que llega por correo y cómo se lee un envío contra los criterios de ICP. El diseño y la mecánica viven en 02-prototipo-y-diseno §9.b.
 type: seo-content
-last_updated: 2026-09-05
+last_updated: 2026-12-21
 status: active
-version: 0.1
+version: 0.2
 owner: Alan Bahena
 ---
 
@@ -12,7 +12,7 @@ owner: Alan Bahena
 
 > **Qué es:** el destino de los tres CTA de la landing. No es una página de contacto — es la **primera conversación, en diferido**: recoge quién es, qué opera y **el reto en sus palabras** antes de que exista una llamada.
 >
-> **Estado:** ✅ **EN VIVO en `zenetapp.com/hablemos`** (v0.4 · tag `v3.2` · 2026-08-20). QA con envío real verificado por el fundador (11 campos + WhatsApp combinado).
+> **Estado:** ✅ **EN VIVO en `zenet.pro/hablemos`** (v0.4 · tag `v3.2` · 2026-08-20; en `zenet.pro` desde el 27-nov). QA con envío real verificado por el fundador (11 campos + WhatsApp combinado). **Desde el 21-dic (tag `v4.14`) tiene una segunda versión, la del chequeo** (§3.7).
 >
 > **Frontera:** aquí vive **el copy y el porqué**. El diseño, la mecánica y el QA viven en `02-prototipo-y-diseno.md` **§9.b**. El artefacto vivo es `hablemos.html` en el repo `zenet-landing`.
 
@@ -103,12 +103,29 @@ Tres trabajos, en orden:
 
 ### 3.6 Legal y éxito
 
-> Al enviar, aceptas que Zenet use tus datos solo para contactarte sobre el Programa Socio Fundador. No compartimos tu información.
->
-> [Cómo cuidamos tus datos](https://zenetapp.com/privacidad)
+> Al enviar, aceptas que Zenet use tus datos solo para contactarte sobre el Programa Socio Fundador. No vendemos tu información ni la compartimos con nadie para sus propios fines. [Cómo cuidamos tus datos](/privacidad)
+
+*(Texto en vivo al 21-dic. La v0.1 de este doc lo tenía más corto: "No compartimos tu información.")*
 
 > **¡Gracias!**
 > Recibimos tu información. Te escribimos pronto para agendar una conversación.
+
+### 3.7 La versión del chequeo (`?desde=chequeo`) · ✅ EN VIVO (2026-12-21 · tag `v4.14`)
+
+La abre el botón **Quiero mi chequeo** de la página *Cómo empezar* (`/hablemos?desde=chequeo`). **Es el mismo formulario:** los tres pasos, sus campos y el aviso legal no cambian. Solo cambian estas piezas:
+
+| Pieza | Normal | Con `?desde=chequeo` |
+|---|---|---|
+| Título del panel | El caos no es el precio de tener un restaurante. | **Empecemos tu chequeo.** |
+| Subtítulo del panel | Cuéntanos de tu operación. Te responde el fundador — no un equipo de ventas. | **Cuéntanos de tu restaurante. Te responde el fundador — no un equipo de ventas.** |
+| *← Volver* | `/` | `/como-empezar` |
+| Éxito | Recibimos tu información. Te escribimos pronto para agendar una conversación. | **Recibimos tu información. Te escribimos pronto para empezar tu chequeo.** |
+| Asunto del correo | Nuevo interesado — Programa Socio Fundador (landing Zenet) | **Nuevo interesado — Chequeo (página Cómo empezar)** |
+| Campo oculto | — | `vino_de` = *Cómo empezar (chequeo)* |
+
+**Por qué:** quien llega desde *Quiero mi chequeo* acaba de pedir su chequeo; un panel que habla de otra cosa lo hace dudar de si llegó al lugar correcto. Y el correo dice de dónde vino, para saber qué página trae a la gente. *El caos no es el precio…* se queda en la versión normal, que es la de la barra.
+
+**Cómo está hecho:** un bloque de JavaScript en `hablemos.html` que lee el parámetro y cambia esos textos. Sin el parámetro, la página es la de siempre.
 
 ---
 
@@ -119,6 +136,8 @@ Un solo POST a Formspree (`f/xrewyvab`) al final del paso 3. Asunto: **"Nuevo in
 `nombre` · `rol` · `email` · `whatsapp` (lada + número ya combinados en un campo) · `restaurante` · `ciudad` · `tipo` · `sucursales` · `ventas` · `reto` · `extra` · `pais` (México, oculto).
 
 `lada` se elimina del payload antes de enviar. `_gotcha` es la trampa antispam.
+
+**Desde la página *Cómo empezar*** (`?desde=chequeo`): el asunto es **"Nuevo interesado — Chequeo (página Cómo empezar)"** y llega un campo más, `vino_de` = *Cómo empezar (chequeo)*.
 
 ---
 
@@ -154,7 +173,7 @@ Un solo POST a Formspree (`f/xrewyvab`) al final del paso 3. Asunto: **"Nuevo in
 |---|---|
 | `01-landing-page/02-prototipo-y-diseno.md` **§9.b** | Diseño, split 44/56, panel, mecánica de pasos, QA, assets |
 | `01-landing-page/01-copy.md` v0.4 · *La raíz* | El titular del panel |
-| `02-demo/00-estrategia-y-copy.md` v0.1 | La otra página hija: `/demo` enlaza aquí como CTA secundario |
+| `02-como-empezar/00-estrategia-y-copy.md` v0.1 | La página *Cómo empezar* (sustituyó a `/demo` el 21-dic): su botón *Quiero mi chequeo* abre la versión del chequeo (§3.7). El doc de `/demo` está en `02-como-empezar/_archive/` |
 | `Product Strategy/_templates/criterios-icp-y-design-partner-fase-a.md` | Los criterios contra los que se lee un envío (§5) |
 | `02-customer-research/07-voice-of-customer.md` | Destino del campo `reto` |
 | `03-oferta-y-pricing/02-programa-socio-fundador-offer.md` | Lo que se promete en el aviso legal y el asunto del correo |
